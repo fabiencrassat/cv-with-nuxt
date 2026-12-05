@@ -48,3 +48,20 @@ it('shows every experience for printing and restores the screen limit afterward'
 
   component.unmount();
 });
+
+it('omits the legacy cover image for V2 experiences only', () => {
+  const component = mount(Experiences, {
+    props: {
+      experiences: {
+        v2: { version: 'V2', job: 'V2 job' },
+        v1: { job: 'V1 job' },
+      },
+    },
+    global: {
+      mocks: { $t: (key: string) => key },
+      stubs: ['CardImage', 'CardItem'],
+    },
+  });
+
+  expect(component.findAll('card-image-stub')).toHaveLength(1);
+});

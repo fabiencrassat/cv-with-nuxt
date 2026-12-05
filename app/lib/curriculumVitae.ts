@@ -25,6 +25,22 @@ interface ICrossRef {
   crossref: string;
 }
 
+interface IExperienceAchievement {
+  title: ILang;
+  details: ILang[];
+}
+
+interface IExperienceImpact {
+  metric: ILang;
+  description: ILang;
+}
+
+interface IExperienceTestimonial {
+  person: ILang;
+  position: ILang;
+  quote: ILang;
+}
+
 interface ICurriculumVitae {
   identity: {
     myself: {
@@ -49,6 +65,14 @@ interface ICurriculumVitae {
       job: ILang;
       jobImage: string;
       society: ICrossRef;
+      version?: string;
+      client?: ILang;
+      summary?: ILang;
+      tags?: ILang[];
+      duration?: ILang;
+      achievements?: IExperienceAchievement[];
+      impacts?: IExperienceImpact[];
+      testimonials?: IExperienceTestimonial[];
       missions?: ILangArray;
     };
   };
@@ -99,24 +123,40 @@ interface ICurriculumVitae {
   };
 }
 
-const Tools = {
+export const Tools = {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   buildValues(_this: CurriculumVitae, lang: string, input: Record<string, Record<string, any>>) {
     const entries = input;
-    // Clone the object not to alter it
     const result = { ...entries };
     for (const entryKey in entries) {
-      const entry = entries[entryKey];
-      // Clone the object not to alter it
-      result[entryKey] = { ...entry };
-      for (const key in entry) {
-        let element = entry[key];
-        element = Tools.getLangValue(element, lang);
-        element = Tools.getCrossRefValue(_this, element);
-        result[entryKey][key] = element;
-      }
+      result[entryKey] = Tools.localizeValue(_this, entries[entryKey], lang);
     }
     return result;
+  },
+
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  localizeValue(_this: CurriculumVitae, element: any, lang: string): any {
+    if (element === null || element === undefined) {
+      return element;
+    }
+    if (Array.isArray(element)) {
+      return element.map(item => Tools.localizeValue(_this, item, lang));
+    }
+    if (typeof element === 'object') {
+      if (Object.prototype.hasOwnProperty.call(element, 'crossref')) {
+        return Tools.getCrossRefValue(_this, element);
+      }
+      if (Object.prototype.hasOwnProperty.call(element, 'fr')
+        || Object.prototype.hasOwnProperty.call(element, 'en')) {
+        return element[lang];
+      }
+      const result: Record<string, unknown> = {};
+      for (const key of Object.keys(element)) {
+        result[key] = Tools.localizeValue(_this, element[key], lang);
+      }
+      return result;
+    }
+    return element;
   },
 
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

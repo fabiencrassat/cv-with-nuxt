@@ -9,7 +9,13 @@
     "name": "educations"
   },
   "experiences": {
-    "name": "experiences"
+    "name": "experiences",
+    "achievements": "Key achievements",
+    "impacts": "Impact",
+    "testimonials": "Testimonials",
+    "showDetails": "Read",
+    "hideDetails": "Hide",
+    "tags": "Areas of focus"
   },
   "hobbies": {
     "name": "hobbies"

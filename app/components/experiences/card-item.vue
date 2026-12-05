@@ -3,9 +3,15 @@
     class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full"
   >
     <div class="m-4">
-      <CardDates :date="experience.date" />
-      <CardTitle :title="experience.job" />
-      <CardContent :items="experience.missions" />
+      <CardItemV2
+        v-if="experience.version === 'V2'"
+        :experience="experience"
+      />
+      <template v-else>
+        <CardDates :date="experience.date" />
+        <CardTitle :title="experience.job" />
+        <CardContent :items="experience.missions" />
+      </template>
     </div>
     <a
       v-if="experience.society && sanitizeUrl !== 'about:blank'"
@@ -28,6 +34,7 @@
 import { sanitizeUrl } from '@braintree/sanitize-url';
 import CardContent from './card-content';
 import CardDates from './card-dates';
+import CardItemV2 from './card-item-v2';
 import CardTitle from './card-title';
 import SocietyContent from './society-content';
 
@@ -35,6 +42,7 @@ export default {
   components: {
     CardContent,
     CardDates,
+    CardItemV2,
     CardTitle,
     SocietyContent,
   },

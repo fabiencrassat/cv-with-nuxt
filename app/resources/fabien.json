@@ -150,36 +150,160 @@
       }
     },
     "ReacteevDevOpsKubernetes": {
+      "version": "V2",
       "date": {
-        "fr": "2020 - Aujourd’hui",
-        "en": "2020 - Present"
+        "fr": "2017 - 2025",
+        "en": "2017 - 2025"
       },
       "job": {
-        "fr": "DevOps / Kubernetes",
-        "en": "DevOps / Kubernetes"
+        "fr": "Responsable du Cloud",
+        "en": "Cloud Operations Manager"
       },
       "jobImage": "/img/experiences/devops.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Administration et exploitation du cluster Kubernetes managé Scaleway hébergeant les outils et services Reacteev, avec environ 30 namespaces.",
-          "Conception des déploiements Helm et industrialisation des mises en production via GitLab CI/CD.",
-          "Gestion des ressources, secrets, certificats et composants liés à la sécurité.",
-          "Exploitation de la stack d’observabilité Prometheus, Grafana et Loki.",
-          "Préparation des montées de version Kubernetes et identification des composants et API dépréciés afin de sécuriser les évolutions de la plateforme.",
-          "Gestion des incidents et maintien en conditions opérationnelles de l’infrastructure."
-        ],
-        "en": [
-          "Administration and operation of the Scaleway managed Kubernetes cluster hosting Reacteev tools and services, with approximately 30 namespaces.",
-          "Design of Helm deployments and industrialisation of production releases through GitLab CI/CD.",
-          "Management of resources, secrets, certificates and security-related components.",
-          "Operation of the Prometheus, Grafana and Loki observability stack.",
-          "Preparation of Kubernetes upgrades and identification of deprecated components and APIs to secure platform evolution.",
-          "Incident management and keeping the infrastructure in operational condition."
-        ]
-      }
+      "client": {
+        "fr": "REACTEEV",
+        "en": "REACTEEV"
+      },
+      "summary": {
+        "fr": "Gestion et évolution de l’infrastructure Cloud de Reacteev sur Scaleway, avec un focus sur l’automatisation, la sécurité et la fiabilité des services.",
+        "en": "Managed and evolved Reacteev’s Cloud infrastructure on Scaleway, focusing on automation, security and service reliability."
+      },
+      "tags": [
+        {
+          "fr": "Kubernetes/Helm/Docker",
+          "en": "Kubernetes/Helm/Docker"
+        },
+        {
+          "fr": "Infra as Code",
+          "en": "Infrastructure as Code"
+        },
+        {
+          "fr": "GitLab CI/CD",
+          "en": "GitLab CI/CD"
+        },
+        {
+          "fr": "Observabilité",
+          "en": "Observability"
+        }
+      ],
+      "duration": {
+        "fr": "8 ans",
+        "en": "8 years"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Gestion et évolution de l’infrastructure Cloud de Reacteev sur Scaleway",
+            "en": "Managed and evolved Reacteev’s Cloud infrastructure on Scaleway"
+          },
+          "details": [
+            {
+              "fr": "Supervision et maintenance du cluster Kubernetes",
+              "en": "Monitored and maintained the Kubernetes cluster"
+            },
+            {
+              "fr": "Montée de version régulière via Helm pour les applications et composants clés",
+              "en": "Regularly upgraded applications and key components using Helm"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Automatisation et fiabilisation des services",
+            "en": "Service automation and reliability"
+          },
+          "details": [
+            {
+              "fr": "Mise en place et gestion des pipelines CI/CD avec GitLab",
+              "en": "Implemented and managed CI/CD pipelines with GitLab"
+            },
+            {
+              "fr": "Intégration d’agents IA pour le suivi des mises à jour au jour le jour et la maintenance proactive",
+              "en": "Integrated AI agents to track day-to-day updates and support proactive maintenance"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Renforcement de la supervision et de l’observabilité",
+            "en": "Strengthened monitoring and observability"
+          },
+          "details": [
+            {
+              "fr": "Déploiement d’une stack de monitoring : Prometheus, Grafana, Velero et audit de l’API Kubernetes",
+              "en": "Deployed a monitoring stack with Prometheus, Grafana and Velero, and audited the Kubernetes API"
+            },
+            {
+              "fr": "Mise en place de tableaux de bord et d’alertes pour améliorer la réactivité",
+              "en": "Created dashboards and alerts to improve responsiveness"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Sécurisation des accès et exposition des services",
+            "en": "Secured access and service exposure"
+          },
+          "details": [
+            {
+              "fr": "Configuration de Traefik avec des middlewares et l’authentification Microsoft 365",
+              "en": "Configured Traefik with middleware and Microsoft 365 authentication"
+            },
+            {
+              "fr": "Gestion automatisée des certificats via cert-manager pour sécuriser les échanges",
+              "en": "Automated certificate management with cert-manager to secure communications"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Architecture micro-services et services internes",
+            "en": "Microservices architecture and internal services"
+          },
+          "details": [
+            {
+              "fr": "Déploiement d’outils internes (websocket, email, LLM) en micro-services",
+              "en": "Deployed internal tools (WebSocket, email, LLM) as microservices"
+            },
+            {
+              "fr": "Amélioration de la scalabilité et de la modularité de l’infrastructure",
+              "en": "Improved infrastructure scalability and modularity"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Gestion Cloud complète, alliant rigueur technique, automatisation et innovation continue dans un contexte Lean et responsabilisant",
+            "en": "Delivered end-to-end Cloud management, combining technical rigour, automation and continuous innovation in a Lean, ownership-driven environment"
+          },
+          "details": []
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "100 %",
+            "en": "100%"
+          },
+          "description": {
+            "fr": "Déploiements, mises à jour et supervision automatisés via CI/CD, Helm et agents IA",
+            "en": "Deployments, updates and monitoring automated through CI/CD, Helm and AI agents"
+          }
+        },
+        {
+          "metric": {
+            "fr": "3 piliers clés",
+            "en": "3 key pillars"
+          },
+          "description": {
+            "fr": "Sécurité (Traefik + M365), observabilité (Grafana) et architecture scalable (micro-services)",
+            "en": "Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)"
+          }
+        }
+      ]
     },
     "ReacteevBoucheDuRhoneFormationAgile": {
       "date": {
@@ -366,6 +490,7 @@
       }
     },
     "ReacteevBnppRiskCoach": {
+      "version": "V2",
       "date": {
         "fr": "Février - Avril 2024",
         "en": "February - April 2024"
@@ -378,36 +503,208 @@
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "J’ai piloté l’implémentation de deux centres d’excellence transverses, dédiés à l’Agilité, au DevOps et à la gestion des risques, au sein de la transformation Agile@Scale d’une grande banque mondiale. Ces centres ont été conçus pour harmoniser les pratiques à travers les différentes équipes, renforcer l’efficacité opérationnelle et diffuser les meilleures pratiques en matière de gestion de projet et de collaboration. Mon intervention a permis de centraliser les compétences clés, d’optimiser les processus et de favoriser une culture d’amélioration continue au sein de l’organisation."
-        ],
-        "en": [
-          "I led the implementation of two cross-functional centres of excellence, dedicated to Agility, DevOps and risk management, within the Agile@Scale transformation of a major global bank. These centres were designed to harmonise practices across the different teams, boost operational efficiency and disseminate best practice in project management and collaboration. My involvement helped to centralise key skills, optimise processes and foster a culture of continuous improvement within the organisation."
-        ]
-      }
+      "client": {
+        "fr": "BNPP Risk",
+        "en": "BNPP Risk"
+      },
+      "summary": {
+        "fr": "Implémentation de deux centres d’excellence transverses dans le cadre de la transformation Agile@Scale.",
+        "en": "Implemented two cross-functional centres of excellence as part of the Agile@Scale transformation."
+      },
+      "tags": [
+        {
+          "fr": "Agile à l’échelle",
+          "en": "Agile at scale"
+        },
+        {
+          "fr": "Implémentation CoE",
+          "en": "CoE implementation"
+        },
+        {
+          "fr": "Coaching équipe",
+          "en": "Team coaching"
+        }
+      ],
+      "duration": {
+        "fr": "3 mois",
+        "en": "3 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Création de deux centres d’excellence : IT & DevOps ; Market & Financial Institution",
+            "en": "Created two centres of excellence: IT & DevOps; Market & Financial Institution"
+          },
+          "details": [
+            {
+              "fr": "Coaching et suivi de leur mise en place",
+              "en": "Coached and supported their implementation"
+            },
+            {
+              "fr": "Création du canvas des centres d’excellence",
+              "en": "Created the centres of excellence canvas"
+            },
+            {
+              "fr": "Optimisation des flux de valeur et des processus par des ateliers de Value Stream Mapping",
+              "en": "Optimised value streams and processes through Value Stream Mapping workshops"
+            },
+            {
+              "fr": "Définition des services rendus transverses et de leurs interactions avec les équipes",
+              "en": "Defined cross-functional services and their interactions with teams"
+            },
+            {
+              "fr": "Définition des KPIs pour mesurer l’efficience des services proposés",
+              "en": "Defined KPIs to measure the effectiveness of the services provided"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Sur cette dernière ligne droite de la transformation Agile@Scale, mise en place en un temps record de deux centres d’excellence pour mieux interagir dans le framework de BNPP Risk",
+            "en": "In the final stretch of the Agile@Scale transformation, rapidly established two centres of excellence to improve collaboration within the BNPP Risk framework"
+          },
+          "details": []
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "4 sites",
+            "en": "4 sites"
+          },
+          "description": {
+            "fr": "Sites internationaux accompagnés et coachés",
+            "en": "International sites supported and coached"
+          }
+        },
+        {
+          "metric": {
+            "fr": "300 participants",
+            "en": "300 participants"
+          },
+          "description": {
+            "fr": "Participants à la communauté Agile@Scale BNPP Risk",
+            "en": "Participants in the BNPP Risk Agile@Scale community"
+          }
+        }
+      ]
     },
     "ReacteevCardifLuxUlysseCoachTech": {
+      "version": "V2",
       "date": {
         "fr": "Février - Avril 2024",
         "en": "February - April 2024"
       },
       "job": {
-        "fr": "Audit organisationnel d’une gestion de projet",
-        "en": "Organisational audit of project management"
+        "fr": "Auditeur gestion de projet",
+        "en": "Project Management Auditor"
       },
       "jobImage": "/img/experiences/cardif-lux-vie.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "J’ai mené un audit organisationnel exhaustif de la gestion de projet dans une Banque d’Affaires au Luxembourg pour leur initiative stratégique majeure. L’objectif était d’évaluer l’efficacité des processus existants, d’identifier les points de friction et de proposer des recommandations pour améliorer la coordination entre les équipes, la gestion des ressources et la gouvernance de projet. Cet audit a permis de mettre en lumière des axes d’amélioration clés pour optimiser les délais, la qualité des livrables, et l’alignement stratégique, garantissant ainsi la réussite du projet dans un environnement complexe et régulé."
-        ],
-        "en": [
-          "I carried out an exhaustive organisational audit of project management at a Luxembourg investment bank for their major strategic initiative. The aim was to assess the effectiveness of existing processes, identify areas of friction and propose recommendations for improving coordination between teams, resource management and project governance. The audit highlighted key areas for improvement to optimise deadlines, quality of deliverables and strategic alignment, thereby ensuring the success of the project in a complex and regulated environment."
-        ]
-      }
+      "client": {
+        "fr": "CARDIF LUX VIE",
+        "en": "CARDIF LUX VIE"
+      },
+      "summary": {
+        "fr": "Audit organisationnel et optimisation de la gestion de projet stratégique.",
+        "en": "Organisational audit and optimisation of strategic project management."
+      },
+      "tags": [
+        {
+          "fr": "Audit",
+          "en": "Audit"
+        },
+        {
+          "fr": "Gestion de projet",
+          "en": "Project management"
+        },
+        {
+          "fr": "Stratégie",
+          "en": "Strategy"
+        }
+      ],
+      "duration": {
+        "fr": "3 mois",
+        "en": "3 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Évaluation et diagnostic",
+            "en": "Assessment and diagnosis"
+          },
+          "details": [
+            {
+              "fr": "Conduite d’une analyse détaillée des processus de gestion de projet, en mettant en évidence les points de friction opérationnels et les défis de coordination entre les départements.",
+              "en": "Conducted a detailed analysis of project management processes, highlighting operational friction points and coordination challenges across departments."
+            },
+            {
+              "fr": "Identification des écarts entre les pratiques actuelles et les meilleures pratiques de gouvernance de projet.",
+              "en": "Identified gaps between current practices and project governance best practices."
+            },
+            {
+              "fr": "Analyse approfondie des workflows de gestion des ressources pour mieux comprendre les dynamiques d’efficacité et les points de blocage impactant la livraison.",
+              "en": "Analysed resource management workflows to better understand efficiency dynamics and delivery bottlenecks."
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Recommandations stratégiques",
+            "en": "Strategic recommendations"
+          },
+          "details": [
+            {
+              "fr": "Proposition de recommandations pour améliorer l’efficacité des processus de gouvernance, optimiser la collaboration entre les équipes et renforcer la structure de gestion du projet.",
+              "en": "Recommended improvements to governance efficiency, team collaboration and the project management structure."
+            },
+            {
+              "fr": "Mise en avant d’axes d’amélioration pour renforcer l’alignement stratégique des projets avec les objectifs globaux.",
+              "en": "Identified improvement areas to strengthen project alignment with overall strategic objectives."
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Optimisation des livrables et qualité de service",
+            "en": "Deliverable optimisation and service quality"
+          },
+          "details": [
+            {
+              "fr": "Définition d’un plan de suivi des évolutions et des progrès à travers des KPI.",
+              "en": "Defined a plan to track changes and progress using KPIs."
+            },
+            {
+              "fr": "Renforcement des pratiques de gouvernance qualité.",
+              "en": "Strengthened quality governance practices."
+            }
+          ]
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "Alignement",
+            "en": "Alignment"
+          },
+          "description": {
+            "fr": "Stratégique de l’organisation pour réduire les points de friction identifiés",
+            "en": "Strategic alignment across the organisation, reducing identified friction points"
+          }
+        },
+        {
+          "metric": {
+            "fr": "Satisfaction",
+            "en": "Satisfaction"
+          },
+          "description": {
+            "fr": "Des parties prenantes grâce à une meilleure transparence et à des livrables de haute qualité",
+            "en": "Stakeholder satisfaction through greater transparency and high-quality deliverables"
+          }
+        }
+      ]
     },
     "ReacteevPMICoach": {
       "date": {
@@ -454,56 +751,276 @@
       }
     },
     "ReacteevBPSSCraftCoach": {
+      "version": "V2",
       "date": {
         "fr": "Décembre 2021 - Septembre 2023",
         "en": "December 2021 - September 2023"
       },
       "job": {
-        "fr": "Coach Agile - DevOps - Craftsman",
-        "en": "Agile & DevOps & Craftsman Coach"
+        "fr": "Coach Agile, Craft & DevOps",
+        "en": "Agile, Craft & DevOps Coach"
       },
       "jobImage": "/img/experiences/BNPP.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Coaching de deux domaines métier d’un grand groupe bancaire international dans le cadre de sa transformation Agile@Scale :",
-          "- Accompagnement et formation au Craftsmanship, méthodes Agile & DevOps,",
-          "- Mise en place des bonnes pratiques,",
-          "- Amélioration de leur chaîne CI/CD,",
-          "- Augmentation de l’interactivité entre les collaborateurs de Paris, Chennai (Inde) et Lisbonne (Portugal)."
-        ],
-        "en": [
-          "Coaching two business areas of a world leader in banking within a major global bank and their Agile@Scale transformation:",
-          "- Coaching and training in Craftsmanship, Agile & DevOps methods,",
-          "- Implementation of best practices,",
-          "- Improvement of their CI/CD chain,",
-          "- Increased interactivity between staff in Paris, Chennai (India) and Lisbon (Portugal)."
-        ]
-      }
+      "client": {
+        "fr": "BP2S",
+        "en": "BP2S"
+      },
+      "summary": {
+        "fr": "Accompagnement et formation des équipes métiers et IT dans leur transition vers l’Agilité à grande échelle, pour renforcer collaboration et efficacité.",
+        "en": "Supporting and training business and IT teams in their transition to large-scale agility, strengthening collaboration and effectiveness."
+      },
+      "tags": [
+        {
+          "fr": "Méthode, formation",
+          "en": "Methods & training"
+        },
+        {
+          "fr": "Transformation Agile",
+          "en": "Agile transformation"
+        },
+        {
+          "fr": "Stratégie & OKR",
+          "en": "Strategy & OKRs"
+        }
+      ],
+      "duration": {
+        "fr": "21 mois",
+        "en": "21 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Augmentation de l’interactivité entre les collaborateurs de Paris, Chennai (Inde) et Lisbonne (Portugal)",
+            "en": "Increased interaction between colleagues in Paris, Chennai (India) and Lisbon (Portugal)"
+          },
+          "details": [
+            {
+              "fr": "Collaboration augmentée par des échanges journaliers",
+              "en": "Stronger collaboration through daily exchanges"
+            },
+            {
+              "fr": "Partage asynchrone avec des outils de tableaux blancs numériques",
+              "en": "Asynchronous sharing with digital whiteboard tools"
+            },
+            {
+              "fr": "Ateliers de travail sur les sujets transverses de la transformation",
+              "en": "Workshops on cross-cutting transformation topics"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Accompagnement et formation au Craftsmanship, méthodes Agile & DevOps",
+            "en": "Craftsmanship, Agile and DevOps coaching and training"
+          },
+          "details": [
+            {
+              "fr": "Formation au Craftsmanship des développeurs des équipes",
+              "en": "Craftsmanship training for team developers"
+            },
+            {
+              "fr": "Formation Agile à la collaboration des 3 amigos",
+              "en": "Agile training in 3 Amigos collaboration"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mise en place des bonnes pratiques",
+            "en": "Established engineering best practices"
+          },
+          "details": [
+            {
+              "fr": "Mise en place de l’Extreme Programming",
+              "en": "Introduced Extreme Programming"
+            },
+            {
+              "fr": "Peer Programming",
+              "en": "Peer programming"
+            },
+            {
+              "fr": "Amélioration de l’existant dans les codes sources",
+              "en": "Improved existing source code"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Amélioration des chaînes CI/CD",
+            "en": "Improved CI/CD pipelines"
+          },
+          "details": [
+            {
+              "fr": "Livraisons plus rapides : de plusieurs jours à quelques heures",
+              "en": "Faster releases: from several days to a few hours"
+            },
+            {
+              "fr": "Amélioration de la qualité grâce à l’automatisation",
+              "en": "Improved quality through automation"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Guidage d’une équipe de coachs multidisciplinaires (Agile, DevOps, Craft, Lean) et répartis sur plusieurs sites",
+            "en": "Guided a multidisciplinary team of Agile, DevOps, Craft and Lean coaches across multiple locations"
+          },
+          "details": []
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "2 domaines",
+            "en": "2 business areas"
+          },
+          "description": {
+            "fr": "Facilitation de leur transformation Agile@Scale pour optimiser l’efficacité et l’innovation.",
+            "en": "Facilitated their Agile@Scale transformation to improve effectiveness and innovation."
+          }
+        },
+        {
+          "metric": {
+            "fr": "3 villes",
+            "en": "3 cities"
+          },
+          "description": {
+            "fr": "Renforcement significatif de l’interactivité entre les équipes de Paris, Chennai (Inde) et Lisbonne (Portugal), favorisant une collaboration dynamique et une synergie accrue à l’échelle mondiale.",
+            "en": "Significantly strengthened interaction between teams in Paris, Chennai (India) and Lisbon (Portugal), fostering dynamic collaboration and greater synergy worldwide."
+          }
+        }
+      ]
     },
     "ReacteevLouboutin": {
+      "version": "V2",
       "date": {
         "fr": "Août 2021 - Septembre 2022",
         "en": "August 2021 - September 2022"
       },
       "job": {
-        "fr": "Scrum Master",
-        "en": "Scrum Master"
+        "fr": "Scrum Master Senior SAFe",
+        "en": "Senior Scrum Master SAFe"
       },
       "jobImage": "/img/experiences/Louboutin.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Coaching d’une équipe de développement d’un leader mondial du luxe pour la former à Scrum et l’accompagner pendant la refonte de son site e-commerce."
-        ],
-        "en": [
-          "Coaching a development team of a world leader in luxury goods in order to train them in Scrum and to accompany them during the redesign of their e-commerce website."
-        ]
-      }
+      "client": {
+        "fr": "LOUBOUTIN",
+        "en": "LOUBOUTIN"
+      },
+      "summary": {
+        "fr": "Coaching d’une équipe de développement Scrum. Renforcer l’auto-organisation, l’efficacité et l’alignement stratégique de l’équipe.",
+        "en": "Coached a Scrum development team, strengthening its self-organisation, effectiveness and strategic alignment."
+      },
+      "tags": [
+        {
+          "fr": "SAFe",
+          "en": "SAFe"
+        },
+        {
+          "fr": "Kanban, Scrum",
+          "en": "Kanban, Scrum"
+        },
+        {
+          "fr": "Coaching d’équipe",
+          "en": "Team coaching"
+        }
+      ],
+      "duration": {
+        "fr": "13 mois",
+        "en": "13 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Implémentation du Scrum",
+            "en": "Implemented Scrum"
+          },
+          "details": [
+            {
+              "fr": "Mise en place du framework Scrum et formation à la rédaction des User Stories INVEST",
+              "en": "Introduced the Scrum framework and trained the team to write INVEST user stories"
+            },
+            {
+              "fr": "Définition d’un modèle de priorisation par la valeur et l’effort",
+              "en": "Defined a prioritisation model based on value and effort"
+            },
+            {
+              "fr": "Optimisation des flux de valeur et des processus par des ateliers de Value Stream Mapping",
+              "en": "Optimised value streams and processes through Value Stream Mapping workshops"
+            },
+            {
+              "fr": "Amélioration de la vélocité de l’équipe en la rendant visible",
+              "en": "Improved team velocity by making it visible"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mesure et priorisation",
+            "en": "Measurement and prioritisation"
+          },
+          "details": [
+            {
+              "fr": "Introduction de la mesure de la valeur des fonctionnalités et d’un modèle de priorisation",
+              "en": "Introduced feature-value measurement and a prioritisation model"
+            },
+            {
+              "fr": "Création d’un tableau de bord de suivi des indicateurs de maturité Scrum, de performance du workflow et de qualité du produit",
+              "en": "Created a dashboard tracking Scrum maturity, workflow performance and product quality indicators"
+            },
+            {
+              "fr": "Mesure des progrès et diffusion des résultats auprès du COPIL et du CODIR métier et IT",
+              "en": "Measured progress and shared results with business and IT steering committees"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Gestion humaine",
+            "en": "People management"
+          },
+          "details": [
+            {
+              "fr": "Ateliers et accompagnement pour lever les réticences au Scrum de l’équipe externe de développeurs",
+              "en": "Facilitated workshops and coaching to address the external development team’s resistance to Scrum"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Grâce à un mélange subtil de coaching et de mentoring, progression de l’équipe de développement par l’amélioration continue",
+            "en": "Blending coaching and mentoring to help the development team progress through continuous improvement"
+          },
+          "details": []
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "4",
+            "en": "4"
+          },
+          "description": {
+            "fr": "PI facilités avec l’équipe",
+            "en": "Program Increments facilitated with the team"
+          }
+        },
+        {
+          "metric": {
+            "fr": "+100%",
+            "en": "+100%"
+          },
+          "description": {
+            "fr": "de Story Points dans la vélocité de l’équipe de développement",
+            "en": "more Story Points in the development team’s velocity"
+          }
+        }
+      ]
     },
     "ReacteevBPSSClientComm": {
       "date": {
@@ -550,120 +1067,702 @@
       }
     },
     "ReacteevThales": {
+      "version": "V2",
       "date": {
         "fr": "Octobre 2019 - Avril 2020",
         "en": "October 2019 - April 2020"
       },
       "job": {
-        "fr": "Coach Agile - DevOps",
+        "fr": "Coach Agile & DevOps",
         "en": "Agile & DevOps Coach"
       },
       "jobImage": "/img/experiences/Thales.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Coaching de 2 équipes (Développement et Infrastructure) d’un leader mondial de l’électronique afin de les accompagner et de les former en Scrum.",
-          "Accompagnement d’une équipe infrastructure pour une construction d’un PAAS et d’un pipeline CI/CD avec Cloud Foundry, Kubernetes, Rancher, Jenkins et VMWare.",
-          "Accompagnement d’une équipe de développement pour un produit de reporting financier avec PowerBI."
-        ],
-        "en": [
-          "Coaching of 2 teams (Development and Infrastructure) of a world leader in electronics in order to accompany and train them in Scrum.",
-          "Coaching an infrastructure team to build a PAAS and a CI/CD pipeline with Cloud Foundry, Kubernetes, Rancher, Jenkins and VMWare.",
-          "Coaching a development team for a financial reporting product with PowerBI."
-        ]
-      }
+      "client": {
+        "fr": "THALES Global Services",
+        "en": "THALES Global Services"
+      },
+      "summary": {
+        "fr": "Accompagnement de deux équipes (PAAS, CI/CD et reporting financier) BI et mise en œuvre de la transformation au sein de la DSI.",
+        "en": "Supporting two teams (PaaS, CI/CD and financial reporting) in BI and implementing the transformation within the IT department."
+      },
+      "tags": [
+        {
+          "fr": "Scrum",
+          "en": "Scrum"
+        },
+        {
+          "fr": "PAAS",
+          "en": "PaaS"
+        },
+        {
+          "fr": "Implémentation de l’agilité",
+          "en": "Agile implementation"
+        }
+      ],
+      "duration": {
+        "fr": "6 mois",
+        "en": "6 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Mise en place de la transformation de la DSI",
+            "en": "Implemented the IT department transformation"
+          },
+          "details": [
+            {
+              "fr": "Transfert de la responsabilité de la transformation de BCG vers les coaches",
+              "en": "Transferred responsibility for the transformation from BCG to the coaches"
+            },
+            {
+              "fr": "Implémentation du Kanban pour fluidifier la prise en charge des équipes à transformer",
+              "en": "Implemented Kanban to streamline the onboarding of teams undergoing transformation"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Accompagnement d’une équipe infrastructure",
+            "en": "Supported an infrastructure team"
+          },
+          "details": [
+            {
+              "fr": "Construction d’un PAAS",
+              "en": "Built a PaaS"
+            },
+            {
+              "fr": "Création d’un pipeline CI/CD avec Cloud Foundry, Kubernetes, Rancher, Jenkins et VMWare",
+              "en": "Created a CI/CD pipeline with Cloud Foundry, Kubernetes, Rancher, Jenkins and VMWare"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Accompagnement d’une équipe produit",
+            "en": "Supported a product team"
+          },
+          "details": [
+            {
+              "fr": "Définition d’un produit de reporting financier",
+              "en": "Defined a financial reporting product"
+            },
+            {
+              "fr": "Montage en compétences d’un Scrum Master",
+              "en": "Mentored a Scrum Master"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Aide à la mise en place de la transformation au sein de la DSI en plus du coaching d’équipe",
+            "en": "Supported the IT department transformation in addition to team coaching"
+          },
+          "details": []
+        }
+      ],
+      "testimonials": [
+        {
+          "person": {
+            "fr": "Mehdi M.",
+            "en": "Mehdi M."
+          },
+          "position": {
+            "fr": "IS/IT Solution Architect",
+            "en": "IS/IT Solution Architect"
+          },
+          "quote": {
+            "fr": "« Fabien est intervenu en plein projet de transformation pour nous accompagner sur la mise en place de la méthodologie Agile. Il a su assimiler rapidement les fonctionnements et contraintes internes pour adapter son accompagnement aux exigences du Groupe. »",
+            "en": "“Fabien joined the transformation project at a critical stage to support us in implementing the Agile methodology. He quickly understood our internal processes and constraints and adapted his approach to the Group’s requirements.”"
+          }
+        }
+      ]
     },
     "ReacteevGroupeRenault": {
+      "version": "V2",
       "date": {
         "fr": "Mars 2019 - Juin 2019",
         "en": "March 2019 - June 2019"
       },
       "job": {
-        "fr": "Coach Lean Startup",
-        "en": "Lean Startup Coach"
+        "fr": "Coach Lean",
+        "en": "Lean Coach"
       },
       "jobImage": "/img/experiences/GroupeRenault.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Coaching d’une équipe multidisciplinaire d’un leader mondial de l’automobile afin d’augmenter et d’améliorer les parcours d’achat des clients."
-        ],
-        "en": [
-          "Coaching of a multidisciplinary team of a world leader in the automotive industry to increase and improve the customer’s buying experience."
-        ]
-      }
+      "client": {
+        "fr": "GROUPE RENAULT",
+        "en": "GROUPE RENAULT"
+      },
+      "summary": {
+        "fr": "Accompagnement d’une équipe pour augmenter et améliorer le parcours d’achat.",
+        "en": "Coached a team to improve and enhance the customer purchase journey."
+      },
+      "tags": [
+        {
+          "fr": "Lean",
+          "en": "Lean"
+        },
+        {
+          "fr": "Innovation",
+          "en": "Innovation"
+        },
+        {
+          "fr": "Parcours clients",
+          "en": "Customer journeys"
+        }
+      ],
+      "duration": {
+        "fr": "4 mois",
+        "en": "4 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Diagnostic et amélioration des processus",
+            "en": "Process diagnosis and improvement"
+          },
+          "details": [
+            {
+              "fr": "Analyse des parcours clients existants : identification des points de friction et des opportunités d’optimisation dans le parcours d’achat",
+              "en": "Analysed existing customer journeys, identifying friction points and opportunities to optimise the purchase journey"
+            },
+            {
+              "fr": "Value Stream Mapping : cartographie des flux de valeur pour identifier et réduire les étapes sans valeur ajoutée",
+              "en": "Used Value Stream Mapping to identify and reduce non-value-adding steps"
+            },
+            {
+              "fr": "Ateliers d’amélioration continue avec les parties prenantes clés pour définir des actions concrètes, soutenir l’engagement des équipes et renforcer l’orientation client",
+              "en": "Facilitated continuous improvement workshops with key stakeholders to define actionable steps, support team engagement and strengthen customer focus"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Coaching Lean et optimisation opérationnelle",
+            "en": "Lean coaching and operational optimisation"
+          },
+          "details": [
+            {
+              "fr": "Formation au Lean et à l’optimisation des processus pour sensibiliser l’équipe aux principes Lean, instaurer une culture d’amélioration continue et encourager l’auto-organisation",
+              "en": "Trained the team in Lean and process optimisation, building awareness of Lean principles, continuous improvement and self-organisation"
+            },
+            {
+              "fr": "Coaching individuel et collectif pour renforcer le rôle des membres de l’équipe et promouvoir une dynamique de collaboration et d’engagement autour de l’amélioration des processus",
+              "en": "Provided individual and group coaching to strengthen team members’ roles and foster collaboration and engagement in process improvement"
+            },
+            {
+              "fr": "Mise en place d’indicateurs de performance (KPIs) pour suivre l’impact des initiatives Lean et ajuster les actions en fonction des résultats",
+              "en": "Introduced performance indicators (KPIs) to track Lean initiatives and adjust actions based on results"
+            }
+          ]
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "+15%",
+            "en": "+15%"
+          },
+          "description": {
+            "fr": "Satisfaction client via des enquêtes post-achat",
+            "en": "Customer satisfaction measured through post-purchase surveys"
+          }
+        },
+        {
+          "metric": {
+            "fr": "20%",
+            "en": "20%"
+          },
+          "description": {
+            "fr": "Réduction des temps de parcours client",
+            "en": "Reduction in customer journey time"
+          }
+        }
+      ]
     },
     "ReacteevRenaultDigital": {
+      "version": "V2",
       "date": {
         "fr": "Février 2018 - Septembre 2019",
         "en": "February 2018 - September 2019"
       },
       "job": {
-        "fr": "Coach Agile - DevOps",
+        "fr": "Coach Agile & DevOps",
         "en": "Agile & DevOps Coach"
       },
       "jobImage": "/img/experiences/RenaultDigital.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Coaching de 4 équipes de développement sur des technologies Big Data (Spark, Hadoop, Hue, DataLake) et Web (Angular, Java, Docker) d’un leader mondial de l’automobile afin d’améliorer leur processus de travail – méthodes (Kanban, Scrum), interaction dans l’équipe (interne et offshore), découverte des besoins, animations d’atelier.",
-          "Mise en place d’une chaîne CI/CD sur GitLab pour des produits Angular/Scala/Spark."
-        ],
-        "en": [
-          "Coaching of 4 development teams on Big Data (Spark, Hadoop, Hue, DataLake) and Web (Angular, Java, Docker) technologies for a world leader in the automotive industry in order to improve their work process - methods (Kanban, Scrum), team interaction (internal and offshore), requirements discovery, workshop animation.",
-          "Set up a CI/CD chain on GitLab for Angular/Scala/Spark products."
-        ]
-      }
+      "client": {
+        "fr": "RENAULT Digital",
+        "en": "RENAULT Digital"
+      },
+      "summary": {
+        "fr": "Accompagnement de 4 équipes de développement sur des technologies Big Data et Web.",
+        "en": "Supported 4 development teams working with Big Data and Web technologies."
+      },
+      "tags": [
+        {
+          "fr": "Big Data, API, Web",
+          "en": "Big Data, API, Web"
+        },
+        {
+          "fr": "Kanban, Scrum",
+          "en": "Kanban, Scrum"
+        },
+        {
+          "fr": "Jenkins/GitLab CI/CD",
+          "en": "Jenkins/GitLab CI/CD"
+        }
+      ],
+      "duration": {
+        "fr": "18 mois",
+        "en": "18 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Coaching de 4 équipes sur les technologies Big Data et Web",
+            "en": "Coached 4 teams working with Big Data and Web technologies"
+          },
+          "details": [
+            {
+              "fr": "Adoption des méthodes Kanban et Scrum",
+              "en": "Adopted Kanban and Scrum methods"
+            },
+            {
+              "fr": "Amélioration de l’efficacité des projets de 40 %",
+              "en": "Improved project efficiency by 40%"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Mise en place d’une chaîne CI/CD sur GitLab",
+            "en": "Set up a CI/CD pipeline on GitLab"
+          },
+          "details": [
+            {
+              "fr": "Accélération des déploiements de produits Angular/Scala/Spark",
+              "en": "Accelerated deployments for Angular/Scala/Spark products"
+            },
+            {
+              "fr": "Réduction du temps de mise en production de 50 %",
+              "en": "Reduced time to production by 50%"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Formation et accompagnement d’une équipe achat",
+            "en": "Trained and coached a purchasing team"
+          },
+          "details": [
+            {
+              "fr": "Augmentation de la satisfaction client de 35 %",
+              "en": "Increased customer satisfaction by 35%"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Dépassement du cadre de la prestation pour servir au mieux le client et accompagner de la transformation au niveau du Groupe",
+            "en": "Went beyond the scope of the engagement to serve the client better and support transformation across the Group"
+          },
+          "details": []
+        }
+      ],
+      "testimonials": [
+        {
+          "person": {
+            "fr": "Erwan D.",
+            "en": "Erwan D."
+          },
+          "position": {
+            "fr": "Product Owner, Enrichment Office",
+            "en": "Product Owner, Enrichment Office"
+          },
+          "quote": {
+            "fr": "« Fabien nous a accompagné efficacement dans notre produit. Il s’adapte à la situation et prend les sujets avec ouverture et une grande capacité d’écoute. Son expérience de développeur lui donne une légitimité et ses conseils sont attentivement entendus. »",
+            "en": "“Fabien supported us effectively throughout our product work. He adapts to the situation and approaches topics with openness and strong listening skills. His experience as a developer gives him credibility, and his advice is carefully considered.”"
+          }
+        }
+      ]
     },
     "ReacteevSocieteGeneral": {
+      "version": "V2",
       "date": {
         "fr": "Janvier 2018 - Mars 2018",
         "en": "January 2018 - March 2018"
       },
       "job": {
-        "fr": "Coach Agile - DevOps",
-        "en": "Agile & DevOps Coach"
+        "fr": "Coach Agile GTS",
+        "en": "GTS Agile Coach"
       },
       "jobImage": "/img/experiences/SocieteGenerale.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Diagnostic de maturité Agile pour 3 équipes fonctionnelles (Développement et Production). Identification des axes d’amélioration et accompagnement d’une équipe développant un DBaaS dans une offre global d’un PaaS et d’une équipe Skype."
-        ],
-        "en": [
-          "Coaching of 3 feature teams (Development and Production) of a global bank leader in order to asset the team Agility level and to start their transformation fostering continuous improvements."
-        ]
-      }
+      "client": {
+        "fr": "SOCIÉTÉ GÉNÉRALE",
+        "en": "SOCIÉTÉ GÉNÉRALE"
+      },
+      "summary": {
+        "fr": "Diagnostic de maturité Agile pour trois équipes fonctionnelles en développement et production.",
+        "en": "Agile maturity assessment for three functional teams in development and production."
+      },
+      "tags": [
+        {
+          "fr": "Méthode, formation",
+          "en": "Methods, training"
+        },
+        {
+          "fr": "Coaching d’équipe",
+          "en": "Team coaching"
+        },
+        {
+          "fr": "SAFe",
+          "en": "SAFe"
+        }
+      ],
+      "duration": {
+        "fr": "3 mois",
+        "en": "3 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Mise en place d’une Feature Team DBaaS",
+            "en": "Established a DBaaS feature team"
+          },
+          "details": [
+            {
+              "fr": "Réalisation d’un diagnostic de maturité Agile de l’équipe",
+              "en": "Assessed the team’s Agile maturity"
+            },
+            {
+              "fr": "Formation à Scrum",
+              "en": "Provided Scrum training"
+            },
+            {
+              "fr": "Participation avec l’équipe à son premier PI Planning",
+              "en": "Joined the team for its first PI Planning"
+            },
+            {
+              "fr": "Atelier pour définir les services orientés clients",
+              "en": "Facilitated a workshop to define customer-oriented services"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Amélioration du service rendu de l’équipe Run DVF CoreEdge",
+            "en": "Improved the service delivered by the Run DVF CoreEdge team"
+          },
+          "details": [
+            {
+              "fr": "Identification des goulots d’étranglement grâce à un diagnostic de maturité Agile",
+              "en": "Identified bottlenecks through an Agile maturity assessment"
+            },
+            {
+              "fr": "Mise en place de correctifs dans le Value Stream",
+              "en": "Implemented improvements in the value stream"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Amélioration du service rendu de l’équipe Skype Task Force",
+            "en": "Improved the service delivered by the Skype Task Force team"
+          },
+          "details": [
+            {
+              "fr": "Identification des goulots d’étranglement grâce à un diagnostic de maturité Agile",
+              "en": "Identified bottlenecks through an Agile maturity assessment"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Amélioration de la performance Agile des équipes grâce aux diagnostics de maturité, aux formations, aux ateliers et aux correctifs dans leurs processus",
+            "en": "Improved the teams’ Agile performance through maturity assessments, training, workshops and process improvements"
+          },
+          "details": []
+        }
+      ],
+      "testimonials": [
+        {
+          "person": {
+            "fr": "Lamine B.",
+            "en": "Lamine B."
+          },
+          "position": {
+            "fr": "Software Engineer, DBaaS GTS/PAS/DVF",
+            "en": "Software Engineer, DBaaS GTS/PAS/DVF"
+          },
+          "quote": {
+            "fr": "« Fabien est un très bon coach avec une vision globale de fonctionnement d’une équipe. Il a un très bon retour d’expérience sur plusieurs sujets. Et il peut pousser l’équipe sur des challenges très intéressants pour approfondir les différentes réflexions. »",
+            "en": "“Fabien is an excellent coach with a holistic view of how a team works. He brings valuable experience across a range of topics and can guide the team through engaging challenges that deepen its thinking.”"
+          }
+        }
+      ]
     },
     "ReacteevPhilippeMorisInternational": {
+      "version": "V2",
       "date": {
         "fr": "Octobre 2017 - Décembre 2017",
         "en": "October 2017 - December 2017"
       },
       "job": {
-        "fr": "Coach Innovation",
-        "en": "Lean Startup Coach"
+        "fr": "Coach Lean Innovation",
+        "en": "Lean Innovation Coach"
       },
-      "jobImage": "/img/experiences/Fortune500.webp",
+      "jobImage": "/img/experiences/philip-morris-international.svg",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Coaching de 3 équipes métiers (Marketing, Ventes, Recherche) d’un leader mondial de l’industrie afin de mettre en oeuvre une démarche d’innovation en utilisant les techniques Lean Startup."
-        ],
-        "en": [
-          "Coaching of 3 feature teams (Marketing, Sales, Research) of a global leader industry in order to foster innovation on existing products using Lean Startup techniques."
-        ]
-      }
+      "client": {
+        "fr": "PHILIP MORRIS INTERNATIONAL",
+        "en": "PHILIP MORRIS INTERNATIONAL"
+      },
+      "summary": {
+        "fr": "Accompagnement de 3 équipes métiers (Marketing, Ventes, Recherche) à l’innovation.",
+        "en": "Supported 3 business teams (Marketing, Sales, Research) in driving innovation."
+      },
+      "tags": [
+        {
+          "fr": "Lean",
+          "en": "Lean"
+        },
+        {
+          "fr": "Innovation",
+          "en": "Innovation"
+        },
+        {
+          "fr": "Stratégie & Produit",
+          "en": "Strategy & Product"
+        }
+      ],
+      "duration": {
+        "fr": "3 mois",
+        "en": "3 months"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Mise en place de la méthodologie Lean Innovation",
+            "en": "Implemented the Lean Innovation methodology"
+          },
+          "details": [
+            {
+              "fr": "Conception d’une vision d’innovation et de changement",
+              "en": "Designed an innovation and change vision"
+            },
+            {
+              "fr": "Animation d’ateliers collaboratifs et de sessions de Design Thinking pour stimuler la créativité et aligner les objectifs métiers",
+              "en": "Facilitated collaborative workshops and Design Thinking sessions to stimulate creativity and align business objectives"
+            },
+            {
+              "fr": "Formation aux principes Lean et aux méthodes de résolution de problèmes pour identifier des leviers d’innovation",
+              "en": "Trained teams in Lean principles and problem-solving methods to identify innovation opportunities"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Optimisation des processus et création de valeur",
+            "en": "Process optimisation and value creation"
+          },
+          "details": [
+            {
+              "fr": "Utilisation du Value Stream Mapping pour réduire les inefficacités et maximiser la création de valeur",
+              "en": "Used Value Stream Mapping to reduce inefficiencies and maximise value creation"
+            },
+            {
+              "fr": "Mise en place de nouveaux processus d’innovation permettant une meilleure réactivité aux évolutions du marché et aux besoins des clients",
+              "en": "Introduced new innovation processes to respond more effectively to market changes and customer needs"
+            },
+            {
+              "fr": "Introduction des concepts des OKR afin d’orienter les équipes vers l’innovation continue",
+              "en": "Introduced OKR concepts to guide teams towards continuous innovation"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Coaching et autonomisation des équipes",
+            "en": "Team coaching and empowerment"
+          },
+          "details": [
+            {
+              "fr": "Coaching des membres d’équipes pour renforcer les principes Lean",
+              "en": "Coached team members to reinforce Lean principles"
+            },
+            {
+              "fr": "Création d’instances de partage et de suivi des initiatives d’innovation",
+              "en": "Created forums to share and track innovation initiatives"
+            },
+            {
+              "fr": "Mise en place d’outils collaboratifs pour faciliter la communication entre les équipes et renforcer la culture d’innovation transversale",
+              "en": "Introduced collaborative tools to improve communication between teams and strengthen a cross-functional innovation culture"
+            }
+          ]
+        }
+      ],
+      "testimonials": [
+        {
+          "person": {
+            "fr": "Virginie A.",
+            "en": "Virginie A."
+          },
+          "position": {
+            "fr": "Senior Project Manager, Market Research",
+            "en": "Senior Project Manager, Market Research"
+          },
+          "quote": {
+            "fr": "« Fabien a pris à cœur sa mission de conseil auprès de notre équipe, nous ouvrant de nouvelles perspectives et nous guidant vers cette nouvelle façon de travailler Lean. »",
+            "en": "“Fabien took his consulting mission with our team at heart, opening up new perspectives for us and guiding us on the path to this new, lean way of working.”"
+          }
+        }
+      ]
+    },
+    "Enablon": {
+      "version": "V2",
+      "date": {
+        "fr": "2009 - 2017",
+        "en": "2009 - 2017"
+      },
+      "job": {
+        "fr": "Scrum Master/Tech Lead Senior",
+        "en": "Senior Scrum Master/Tech Lead"
+      },
+      "jobImage": "/img/experiences/tech-leader.webp",
+      "society": {
+        "crossref": "societies.enablon"
+      },
+      "client": {
+        "fr": "ENABLON",
+        "en": "ENABLON"
+      },
+      "summary": {
+        "fr": "Expert en leadership technique, Scrum Mastering et transformation agile, optimisant la collaboration, l’architecture logicielle et la qualité des livrables.",
+        "en": "Expert in technical leadership, Scrum Mastery and agile transformation, improving collaboration, software architecture and deliverable quality."
+      },
+      "tags": [
+        {
+          "fr": "Méthode, formation",
+          "en": "Methods, training"
+        },
+        {
+          "fr": "Scrum",
+          "en": "Scrum"
+        },
+        {
+          "fr": "Spotify",
+          "en": "Spotify"
+        }
+      ],
+      "duration": {
+        "fr": "8 ans",
+        "en": "8 years"
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Leadership technique et gestion d’équipe",
+            "en": "Technical leadership and team management"
+          },
+          "details": [
+            {
+              "fr": "Direction d’équipes agiles internationales pour le développement de solutions logicielles innovantes, avec une livraison fiable et dans les délais",
+              "en": "Led international agile teams developing innovative software solutions, delivering reliably and on schedule"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Conception et optimisation d’architectures",
+            "en": "Architecture design and optimisation"
+          },
+          "details": [
+            {
+              "fr": "Définition et implémentation d’architectures robustes pour des applications complexes, y compris un gestionnaire de source interne similaire à Git",
+              "en": "Defined and implemented robust architectures for complex applications, including an internal Git-like source control system"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Transition Agile et Scrum Mastering",
+            "en": "Agile transformation and Scrum Mastery"
+          },
+          "details": [
+            {
+              "fr": "Facilitation des cérémonies Scrum, mise en place des bonnes pratiques Agile (XP, Peer Programming) et coaching pour renforcer l’auto-organisation des équipes",
+              "en": "Facilitated Scrum ceremonies, introduced Agile practices (XP, peer programming) and coached teams to strengthen self-organisation"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Amélioration des processus",
+            "en": "Process improvement"
+          },
+          "details": [
+            {
+              "fr": "Optimisation des chaînes CI/CD, réduisant les temps de livraison de plusieurs jours à quelques heures, et amélioration de la qualité grâce à l’automatisation",
+              "en": "Optimised CI/CD pipelines, reducing delivery times from several days to a few hours and improving quality through automation"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Gestion des parties prenantes",
+            "en": "Stakeholder management"
+          },
+          "details": [
+            {
+              "fr": "Coordination des activités de support niveau 3 et communication proactive via tableaux de bord, plannings unifiés et réunions de suivi",
+              "en": "Coordinated Level 3 support activities and communicated proactively through dashboards, unified schedules and follow-up meetings"
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Avec une expertise combinée en leadership technique, transformation agile et delivery efficace, Fabien est un atout clé pour accélérer les projets technologiques tout en améliorant la collaboration et la qualité des livrables",
+            "en": "Combining technical leadership, agile transformation and effective delivery, Fabien helps organisations accelerate technology projects while improving collaboration and deliverable quality"
+          },
+          "details": []
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "+40",
+            "en": "+40"
+          },
+          "description": {
+            "fr": "Membres d’équipes distribuées coordonnés",
+            "en": "Members of distributed teams coordinated"
+          }
+        },
+        {
+          "metric": {
+            "fr": "Excellence",
+            "en": "Excellence"
+          },
+          "description": {
+            "fr": "Technique & satisfaction client",
+            "en": "Technical excellence & customer satisfaction"
+          }
+        }
+      ]
     },
     "EnablonInfraSquad": {
       "date": {
@@ -1089,6 +2188,92 @@
     }
   },
   "skills": {
+    "chatgpt": {
+      "label": {
+        "fr": "",
+        "en": ""
+      },
+      "svg": "ColoursSvgIcon",
+      "items": [
+        {
+          "percentage": 95,
+          "name": {
+            "fr": "Coaching et transformation",
+            "en": "Coaching and transformation"
+          }
+        },
+        {
+          "percentage": 95,
+          "name": {
+            "fr": "Formation et pédagogie",
+            "en": "Training and Education"
+          }
+        },
+        {
+          "percentage": 90,
+          "name": {
+            "fr": "Leadership technique",
+            "en": "Technical Leadership"
+          }
+        },
+        {
+          "percentage": 85,
+          "name": {
+            "fr": "Architecture logicielle",
+            "en": "Software Architecture"
+          }
+        },
+        {
+          "percentage": 85,
+          "name": {
+            "fr": "Gestion de projets et delivery",
+            "en": "Project Management and Delivery"
+          }
+        },
+        {
+          "percentage": 80,
+          "name": {
+            "fr": "Développement logiciel",
+            "en": "Software Development"
+          }
+        },
+        {
+          "percentage": 80,
+          "name": {
+            "fr": "DevOps et Cloud",
+            "en": "DevOps and Cloud"
+          }
+        },
+        {
+          "percentage": 75,
+          "name": {
+            "fr": "IA agentique et automatisation",
+            "en": "Agentic AI and Automation"
+          }
+        },
+        {
+          "percentage": 75,
+          "name": {
+            "fr": "Stratégie produit et innovation",
+            "en": "Product Strategy and Innovation"
+          }
+        },
+        {
+          "percentage": 70,
+          "name": {
+            "fr": "Avant-vente et relation client",
+            "en": "Pre-sales and Customer Relations"
+          }
+        },
+        {
+          "percentage": 45,
+          "name": {
+            "fr": "Management hiérarchique",
+            "en": "Hierarchical Management"
+          }
+        }
+      ]
+    },
     "working": {
       "label": {
         "fr": "Méthode de travail",

@@ -11,7 +11,10 @@
           class="w-12 mr-4"
         />
         <div class="w-full">
-          <h2 class="text-lg font-semibold text-gray-900 mt-2 mb-4">
+          <h2
+            v-if="skillsGroupValue.label"
+            class="text-lg font-semibold text-gray-900 mt-2 mb-4"
+          >
             {{ skillsGroupValue.label }}
           </h2>
           <ProgressBar

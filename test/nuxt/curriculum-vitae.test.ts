@@ -1,0 +1,320 @@
+import { expect, it } from 'vitest';
+import CurriculumVitae, { Tools } from '../../app/lib/curriculumVitae';
+
+it('localizes nested experience values from their nearest translation fields', () => {
+  const curriculum = new CurriculumVitae('en');
+
+  const experiences = curriculum.getExperiences();
+  const experience = experiences.ReacteevBPSSCraftCoach as {
+    tags: string[];
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+
+  expect(experience.tags).toEqual([
+    'Methods & training',
+    'Agile transformation',
+    'Strategy & OKRs',
+  ]);
+  expect(experience.achievements[0]!.title)
+    .toBe('Increased interaction between colleagues in Paris, Chennai (India) and Lisbon (Portugal)');
+  expect(experience.achievements[0]!.details[0])
+    .toBe('Stronger collaboration through daily exchanges');
+  expect(experience.impacts[0]).toEqual({
+    metric: '2 business areas',
+    description: 'Facilitated their Agile@Scale transformation to improve effectiveness and innovation.',
+  });
+
+  const reacteevCloud = experiences.ReacteevDevOpsKubernetes as {
+    version: string;
+    date: string;
+    job: string;
+    summary: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(reacteevCloud.version).toBe('V2');
+  expect(reacteevCloud.date).toBe('2017 - 2025');
+  expect(reacteevCloud.job).toBe('Cloud Operations Manager');
+  expect(reacteevCloud.summary).toContain('Scaleway');
+  expect(reacteevCloud.tags).toEqual([
+    'Kubernetes/Helm/Docker',
+    'Infrastructure as Code',
+    'GitLab CI/CD',
+    'Observability',
+  ]);
+  expect(reacteevCloud.duration).toBe('8 years');
+  expect(reacteevCloud.achievements[2]!.title).toBe('Strengthened monitoring and observability');
+  expect(reacteevCloud.impacts).toEqual([
+    {
+      metric: '100%',
+      description: 'Deployments, updates and monitoring automated through CI/CD, Helm and AI agents',
+    },
+    {
+      metric: '3 key pillars',
+      description: 'Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)',
+    },
+  ]);
+
+  const bnppRisk = experiences.ReacteevBnppRiskCoach as {
+    version: string;
+    client: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(bnppRisk.version).toBe('V2');
+  expect(bnppRisk.client).toBe('BNPP Risk');
+  expect(bnppRisk.tags).toEqual([
+    'Agile at scale',
+    'CoE implementation',
+    'Team coaching',
+  ]);
+  expect(bnppRisk.duration).toBe('3 months');
+  expect(bnppRisk.achievements[0]!.details).toContain(
+    'Defined KPIs to measure the effectiveness of the services provided',
+  );
+  expect(bnppRisk.impacts).toEqual([
+    {
+      metric: '4 sites',
+      description: 'International sites supported and coached',
+    },
+    {
+      metric: '300 participants',
+      description: 'Participants in the BNPP Risk Agile@Scale community',
+    },
+  ]);
+
+  const cardifLux = experiences.ReacteevCardifLuxUlysseCoachTech as {
+    version: string;
+    client: string;
+    job: string;
+    summary: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(cardifLux.version).toBe('V2');
+  expect(cardifLux.client).toBe('CARDIF LUX VIE');
+  expect(cardifLux.job).toBe('Project Management Auditor');
+  expect(cardifLux.summary).toContain('strategic project management');
+  expect(cardifLux.tags).toEqual(['Audit', 'Project management', 'Strategy']);
+  expect(cardifLux.duration).toBe('3 months');
+  expect(cardifLux.achievements[0]!.title).toBe('Assessment and diagnosis');
+  expect(cardifLux.achievements[2]!.details[1])
+    .toBe('Strengthened quality governance practices.');
+  expect(cardifLux.impacts).toEqual([
+    {
+      metric: 'Alignment',
+      description: 'Strategic alignment across the organisation, reducing identified friction points',
+    },
+    {
+      metric: 'Satisfaction',
+      description: 'Stakeholder satisfaction through greater transparency and high-quality deliverables',
+    },
+  ]);
+
+  const louboutin = experiences.ReacteevLouboutin as {
+    version: string;
+    client: string;
+    job: string;
+    summary: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(louboutin.version).toBe('V2');
+  expect(louboutin.client).toBe('LOUBOUTIN');
+  expect(louboutin.job).toBe('Senior Scrum Master SAFe');
+  expect(louboutin.summary).toContain('self-organisation');
+  expect(louboutin.tags).toEqual(['SAFe', 'Kanban, Scrum', 'Team coaching']);
+  expect(louboutin.duration).toBe('13 months');
+  expect(louboutin.achievements[0]!.details).toContain(
+    'Introduced the Scrum framework and trained the team to write INVEST user stories',
+  );
+  expect(louboutin.impacts).toEqual([
+    {
+      metric: '4',
+      description: 'Program Increments facilitated with the team',
+    },
+    {
+      metric: '+100%',
+      description: 'more Story Points in the development team’s velocity',
+    },
+  ]);
+
+  const societeGenerale = experiences.ReacteevSocieteGeneral as {
+    version: string;
+    client: string;
+    job: string;
+    summary: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    testimonials: { person: string; position: string; quote: string }[];
+  };
+  expect(societeGenerale.version).toBe('V2');
+  expect(societeGenerale.client).toBe('SOCIÉTÉ GÉNÉRALE');
+  expect(societeGenerale.job).toBe('GTS Agile Coach');
+  expect(societeGenerale.summary).toContain('three functional teams');
+  expect(societeGenerale.tags).toEqual(['Methods, training', 'Team coaching', 'SAFe']);
+  expect(societeGenerale.duration).toBe('3 months');
+  expect(societeGenerale.achievements[0]!.details).toContain(
+    'Joined the team for its first PI Planning',
+  );
+  expect(societeGenerale.testimonials[0]).toEqual({
+    person: 'Lamine B.',
+    position: 'Software Engineer, DBaaS GTS/PAS/DVF',
+    quote: '“Fabien is an excellent coach with a holistic view of how a team works. He brings valuable experience across a range of topics and can guide the team through engaging challenges that deepen its thinking.”',
+  });
+
+  const enablon = experiences.Enablon as {
+    version: string;
+    client: string;
+    job: string;
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(enablon.version).toBe('V2');
+  expect(enablon.client).toBe('ENABLON');
+  expect(enablon.job).toBe('Senior Scrum Master/Tech Lead');
+  expect(enablon.duration).toBe('8 years');
+  expect(enablon.achievements[1]!.details[0])
+    .toContain('Git-like source control system');
+  expect(enablon.impacts).toEqual([
+    {
+      metric: '+40',
+      description: 'Members of distributed teams coordinated',
+    },
+    {
+      metric: 'Excellence',
+      description: 'Technical excellence & customer satisfaction',
+    },
+  ]);
+
+  const pmi = experiences.ReacteevPhilippeMorisInternational as {
+    version: string;
+    client: string;
+    job: string;
+    summary: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    testimonials: { person: string; position: string; quote: string }[];
+  };
+  expect(pmi.version).toBe('V2');
+  expect(pmi.client).toBe('PHILIP MORRIS INTERNATIONAL');
+  expect(pmi.job).toBe('Lean Innovation Coach');
+  expect(pmi.summary).toContain('3 business teams');
+  expect(pmi.tags).toEqual(['Lean', 'Innovation', 'Strategy & Product']);
+  expect(pmi.duration).toBe('3 months');
+  expect(pmi.achievements[0]!.title).toBe('Implemented the Lean Innovation methodology');
+  expect(pmi.testimonials[0]).toEqual({
+    person: 'Virginie A.',
+    position: 'Senior Project Manager, Market Research',
+    quote: '“Fabien took his consulting mission with our team at heart, opening up new perspectives for us and guiding us on the path to this new, lean way of working.”',
+  });
+
+  const groupeRenault = experiences.ReacteevGroupeRenault as {
+    version: string;
+    client: string;
+    job: string;
+    summary: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(groupeRenault.version).toBe('V2');
+  expect(groupeRenault.client).toBe('GROUPE RENAULT');
+  expect(groupeRenault.job).toBe('Lean Coach');
+  expect(groupeRenault.summary).toContain('customer purchase journey');
+  expect(groupeRenault.tags).toEqual(['Lean', 'Innovation', 'Customer journeys']);
+  expect(groupeRenault.duration).toBe('4 months');
+  expect(groupeRenault.achievements[0]!.title).toBe('Process diagnosis and improvement');
+  expect(groupeRenault.impacts).toEqual([
+    {
+      metric: '+15%',
+      description: 'Customer satisfaction measured through post-purchase surveys',
+    },
+    {
+      metric: '20%',
+      description: 'Reduction in customer journey time',
+    },
+  ]);
+
+  const thales = experiences.ReacteevThales as {
+    client: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    testimonials: { person: string; position: string; quote: string }[];
+  };
+  expect(thales.client).toBe('THALES Global Services');
+  expect(thales.tags).toEqual(['Scrum', 'PaaS', 'Agile implementation']);
+  expect(thales.duration).toBe('6 months');
+  expect(thales.achievements[0]!.title)
+    .toBe('Implemented the IT department transformation');
+  expect(thales.achievements[1]!.details[1])
+    .toBe('Created a CI/CD pipeline with Cloud Foundry, Kubernetes, Rancher, Jenkins and VMWare');
+  expect(thales.testimonials[0]).toEqual({
+    person: 'Mehdi M.',
+    position: 'IS/IT Solution Architect',
+    quote: '“Fabien joined the transformation project at a critical stage to support us in implementing the Agile methodology. He quickly understood our internal processes and constraints and adapted his approach to the Group’s requirements.”',
+  });
+
+  const renaultDigital = experiences.ReacteevRenaultDigital as {
+    client: string;
+    tags: string[];
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    testimonials: { person: string; position: string; quote: string }[];
+  };
+  expect(renaultDigital.client).toBe('RENAULT Digital');
+  expect(renaultDigital.tags).toEqual([
+    'Big Data, API, Web',
+    'Kanban, Scrum',
+    'Jenkins/GitLab CI/CD',
+  ]);
+  expect(renaultDigital.duration).toBe('18 months');
+  expect(renaultDigital.achievements[0]!.title)
+    .toBe('Coached 4 teams working with Big Data and Web technologies');
+  expect(renaultDigital.achievements[1]!.details[1])
+    .toBe('Reduced time to production by 50%');
+  expect(renaultDigital.testimonials[0]).toEqual({
+    person: 'Erwan D.',
+    position: 'Product Owner, Enrichment Office',
+    quote: '“Fabien supported us effectively throughout our product work. He adapts to the situation and approaches topics with openness and strong listening skills. His experience as a developer gives him credibility, and his advice is carefully considered.”',
+  });
+});
+
+it('covers localized, array, cross-reference and plain values', () => {
+  const curriculum = new CurriculumVitae('fr');
+
+  expect(Tools.localizeValue(curriculum, null, 'fr')).toBeNull();
+  expect(Tools.localizeValue(curriculum, undefined, 'fr')).toBeUndefined();
+  expect(Tools.localizeValue(curriculum, 'plain', 'fr')).toBe('plain');
+  expect(Tools.localizeValue(curriculum, { fr: 'bonjour', en: 'hello' }, 'fr')).toBe('bonjour');
+  expect(Tools.localizeValue(curriculum, [{ fr: 'un', en: 'one' }], 'fr')).toEqual(['un']);
+  expect(Tools.localizeValue(curriculum, { label: 'unchanged' }, 'fr')).toEqual({
+    label: 'unchanged',
+  });
+  expect(Tools.localizeValue(
+    curriculum,
+    { crossref: 'curriculumVitae.identity.myself.fullName' },
+    'fr',
+  )).toBe('Fabien Crassat');
+
+  expect(Tools.getCrossRefValue(curriculum, { name: 'plain' }))
+    .toEqual({ name: 'plain' });
+  expect(Tools.getLangValue('plain', 'fr')).toBe('plain');
+  expect(Tools.getLangValue({ fr: 'bonjour', en: 'hello' }, 'fr')).toBe('bonjour');
+  expect(Tools.getLangValue({ fr: 'bonjour' } as { fr: string; en: string }, 'fr')).toBe('bonjour');
+  expect(Tools.getLangValue({ en: 'hello' } as { fr: string; en: string }, 'en')).toBe('hello');
+});

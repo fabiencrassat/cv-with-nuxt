@@ -3,7 +3,6 @@
   <svgIcon>
     <g transform="translate(0,-1032.3622)">
       <ellipse
-        id="path4204"
         style="stroke: none"
         cx="10.101525"
         cy="1042.3555"
@@ -11,7 +10,6 @@
         ry="9.9827976"
       />
       <ellipse
-        id="path3361"
         style="
           display: inline;
           fill: #ffffff;
@@ -29,7 +27,6 @@
         ry="0.45882437"
       />
       <ellipse
-        id="ellipse4163"
         ry="0.50120777"
         rx="0.50030565"
         cy="1036.2485"
@@ -47,7 +44,6 @@
         "
       />
       <ellipse
-        id="ellipse4165"
         style="
           display: inline;
           fill: #ffffff;
@@ -65,7 +61,6 @@
         ry="0.53595906"
       />
       <ellipse
-        id="ellipse4167"
         ry="0.56833929"
         rx="0.55971771"
         cy="1038.1448"
@@ -83,7 +78,6 @@
         "
       />
       <ellipse
-        id="ellipse4169"
         ry="0.24130929"
         rx="0.2406394"
         cy="1041.4889"
@@ -101,7 +95,6 @@
         "
       />
       <ellipse
-        id="ellipse4171"
         style="
           display: inline;
           fill: #ffffff;
@@ -119,7 +112,6 @@
         ry="0.2508494"
       />
       <ellipse
-        id="ellipse4173"
         ry="0.29091796"
         rx="0.28800935"
         cy="1040.0865"
@@ -137,7 +129,6 @@
         "
       />
       <ellipse
-        id="ellipse4175"
         style="
           display: inline;
           fill: #ffffff;
@@ -155,7 +146,6 @@
         ry="0.34052667"
       />
       <ellipse
-        id="ellipse4177"
         ry="0.36723903"
         rx="0.36380127"
         cy="1037.7777"
@@ -173,7 +163,6 @@
         "
       />
       <ellipse
-        id="ellipse4179"
         style="
           display: inline;
           fill: #ffffff;
@@ -191,7 +180,6 @@
         ry="0.41875574"
       />
       <ellipse
-        id="ellipse4181"
         style="
           display: inline;
           fill: #ffffff;
@@ -209,7 +197,6 @@
         ry="0.31281576"
       />
       <ellipse
-        id="ellipse4183"
         ry="0.329988"
         rx="0.330273"
         cy="1047.6145"
@@ -227,7 +214,6 @@
         "
       />
       <ellipse
-        id="ellipse4185"
         style="
           display: inline;
           fill: #ffffff;
@@ -245,7 +231,6 @@
         ry="0.38722882"
       />
       <ellipse
-        id="ellipse4187"
         ry="0.4540098"
         rx="0.45532966"
         cy="1044.8669"
@@ -263,7 +248,6 @@
         "
       />
       <ellipse
-        id="ellipse4189"
         style="
           display: inline;
           fill: #ffffff;
@@ -281,7 +265,6 @@
         ry="0.48835427"
       />
       <ellipse
-        id="ellipse4191"
         ry="0.55311483"
         rx="0.55185282"
         cy="1042.1962"
@@ -299,7 +282,6 @@
         "
       />
       <ellipse
-        id="ellipse4193"
         style="
           display: inline;
           fill: #ffffff;
@@ -317,7 +299,6 @@
         ry="0.60708201"
       />
       <ellipse
-        id="ellipse4195"
         ry="0.65835083"
         rx="0.65367949"
         cy="1042.0316"
@@ -335,7 +316,6 @@
         "
       />
       <ellipse
-        id="ellipse4197"
         style="
           display: inline;
           fill: #ffffff;
@@ -353,7 +333,6 @@
         ry="0.70961958"
       />
       <ellipse
-        id="ellipse4199"
         ry="0.75818998"
         rx="0.75282657"
         cy="1044.8541"

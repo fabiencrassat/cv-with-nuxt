@@ -9,7 +9,13 @@
     "name": "formations"
   },
   "experiences": {
-    "name": "expériences"
+    "name": "expériences",
+    "achievements": "Réalisations",
+    "impacts": "Impacts",
+    "testimonials": "Témoignages",
+    "showDetails": "Lire",
+    "hideDetails": "Masquer",
+    "tags": "Domaines d’intervention"
   },
   "hobbies": {
     "name": "centres d’intérêt"
