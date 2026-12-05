@@ -143,11 +143,11 @@ export const Tools = {
       return element.map(item => Tools.localizeValue(_this, item, lang));
     }
     if (typeof element === 'object') {
-      if (Object.prototype.hasOwnProperty.call(element, 'crossref')) {
+      if (Object.hasOwn(element, 'crossref')) {
         return Tools.getCrossRefValue(_this, element);
       }
-      if (Object.prototype.hasOwnProperty.call(element, 'fr')
-        || Object.prototype.hasOwnProperty.call(element, 'en')) {
+      if (Object.hasOwn(element, 'fr')
+        || Object.hasOwn(element, 'en')) {
         return element[lang];
       }
       const result: Record<string, unknown> = {};
