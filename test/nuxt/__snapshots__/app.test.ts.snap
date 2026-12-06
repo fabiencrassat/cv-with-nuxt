@@ -296,12 +296,12 @@ exports[`can mount an app with /en/fabien route 1`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0">
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
             <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <article data-v-5c5c946d="" class="space-y-5">
-                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)]">
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
                     <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/devops.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
                     <div data-v-5c5c946d="" class="space-y-5">
                       <header data-v-5c5c946d="" class="space-y-3">
@@ -1127,12 +1127,12 @@ exports[`can mount an app with /en/fabien route 2`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0">
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
             <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <article data-v-5c5c946d="" class="space-y-5">
-                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)]">
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
                     <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/devops.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
                     <div data-v-5c5c946d="" class="space-y-5">
                       <header data-v-5c5c946d="" class="space-y-3">
@@ -1958,12 +1958,12 @@ exports[`can mount an app with /en/fabien route 3`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0">
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
             <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <article data-v-5c5c946d="" class="space-y-5">
-                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)]">
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
                     <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/devops.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
                     <div data-v-5c5c946d="" class="space-y-5">
                       <header data-v-5c5c946d="" class="space-y-3">
@@ -2789,12 +2789,12 @@ exports[`can mount an app with /en/fabien route 4`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0">
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
             <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <article data-v-5c5c946d="" class="space-y-5">
-                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)]">
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
                     <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/devops.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
                     <div data-v-5c5c946d="" class="space-y-5">
                       <header data-v-5c5c946d="" class="space-y-3">
@@ -3618,12 +3618,12 @@ exports[`can mount an app with /fr/fabien route 1`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0">
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
             <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <article data-v-5c5c946d="" class="space-y-5">
-                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)]">
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
                     <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/devops.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
                     <div data-v-5c5c946d="" class="space-y-5">
                       <header data-v-5c5c946d="" class="space-y-3">

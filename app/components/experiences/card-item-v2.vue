@@ -1,8 +1,11 @@
 <template>
-  <article class="space-y-5">
+  <article class="experience-v2 space-y-5">
     <div
       class="experience-intro grid items-stretch gap-4"
-      :class="{ 'sm:grid-cols-[12rem_minmax(0,1fr)]': experience.jobImage }"
+      :class="{
+        'sm:grid-cols-[12rem_minmax(0,1fr)]': experience.jobImage,
+        'experience-intro--with-image': experience.jobImage,
+      }"
     >
       <div
         v-if="experience.jobImage"
@@ -222,12 +225,102 @@ export default {
 }
 
 @media print {
+  .experience-intro {
+    break-inside: avoid;
+  }
+
+  .experience-intro--with-image {
+    grid-template-columns: 24mm minmax(0, 1fr) !important;
+    gap: 2mm !important;
+  }
+
+  .experience-intro > div:first-child {
+    width: 24mm;
+    height: 24mm;
+    min-height: 0;
+    border-radius: 1mm;
+  }
+
+  .experience-intro img {
+    width: 24mm;
+    height: 24mm;
+    min-height: 0;
+  }
+
+  .experience-intro header {
+    gap: 1mm;
+  }
+
+  .experience-intro header > div:first-child p {
+    font-size: 7pt;
+  }
+
+  .experience-intro h2 {
+    margin: 0 0 1mm;
+    font-size: 11pt;
+    line-height: 1.15;
+  }
+
+  .experience-intro header > p {
+    font-size: 8pt;
+    line-height: 1.25;
+  }
+
+  .experience-intro ul {
+    gap: 1mm;
+  }
+
+  .experience-intro ul li {
+    padding: 0.5mm 1.5mm;
+    font-size: 7pt;
+  }
+
+  .experience-details {
+    margin-top: 2mm !important;
+    gap: 2mm !important;
+  }
+
   .experience-details[hidden] {
     display: block !important;
   }
 
   .experience-details-toggle {
     display: none !important;
+  }
+
+  .experience-details h3 {
+    margin-bottom: 1mm;
+    font-size: 9pt;
+    break-after: avoid;
+  }
+
+  .experience-details h4 {
+    break-after: avoid;
+  }
+
+  .experience-details section > ul {
+    gap: 1mm;
+  }
+
+  .experience-details li {
+    break-inside: avoid;
+  }
+
+  .experience-details section > ul.grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .experience-details section > ul.grid > li {
+    padding: 2mm;
+  }
+
+  .experience-details section > ul.grid > li > p:first-child {
+    font-size: 11pt;
+  }
+
+  .experience-details blockquote {
+    padding: 2.5mm;
+    break-inside: avoid;
   }
 }
 </style>

@@ -4,7 +4,10 @@
       v-for="(value, key) in showingExperiences"
       :key="key"
       class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0"
-      :class="{ 'lg:flex': value.version !== 'V2' }"
+      :class="{
+        'lg:flex': value.version !== 'V2',
+        'experience-card-v2': value.version === 'V2',
+      }"
     >
       <CardImage
         v-if="value.version !== 'V2'"

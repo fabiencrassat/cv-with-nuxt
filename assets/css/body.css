@@ -211,7 +211,7 @@ body {
     line-height: 1.15;
   }
 
-  #experiences > div > .max-w-sm {
+  #experiences > div > .max-w-sm:not(.experience-card-v2) {
     display: flex;
     width: auto;
     max-width: none;
@@ -221,16 +221,42 @@ body {
     break-inside: avoid;
   }
 
-  #experiences .max-w-sm > div:first-child {
+  #experiences .max-w-sm:not(.experience-card-v2) > div:first-child {
     width: 16mm;
     height: 16mm;
     flex: 0 0 16mm;
     border-radius: 1mm;
   }
 
-  #experiences .max-w-sm > div:nth-child(2) {
+  #experiences .max-w-sm:not(.experience-card-v2) > div:nth-child(2) {
     min-width: 0;
     flex-direction: row;
+  }
+
+  #experiences > div > .experience-card-v2 {
+    display: block;
+    width: auto;
+    max-width: none;
+    margin: 0 0 2mm;
+    border-bottom: 0.2mm solid #d1d5db;
+    box-shadow: none;
+    break-inside: auto;
+  }
+
+  #experiences .experience-card-v2 > div:first-child {
+    width: auto;
+    height: auto;
+    flex: none;
+    border-radius: 0;
+  }
+
+  #experiences .experience-card-v2 > div:first-child > div:first-child {
+    margin: 0;
+  }
+
+  #experiences .experience-card-v2 > div:first-child > a,
+  #experiences .experience-card-v2 > div:first-child > div:last-child {
+    padding: 1mm 0;
   }
 
   #experiences .max-w-sm > div:nth-child(2) > div:first-child {
