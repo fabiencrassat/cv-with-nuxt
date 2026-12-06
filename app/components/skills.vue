@@ -1,29 +1,35 @@
 <template>
-  <div>
+  <div class="grid w-full grid-cols-1 gap-4">
     <div
       v-for="(skillsGroupValue, skillsGroupKey) in skills"
       :key="skillsGroupKey"
-      class="flex bg-white shadow-lg rounded-lg md:mx-auto max-w-md md:max-w-2xl mb-4 last:mb-0"
+      class="flex w-full rounded-lg bg-white shadow-lg"
     >
-      <div class="flex items-start px-4 py-6 w-full">
+      <div class="flex w-full items-start px-4 py-6">
         <component
           :is="skillsGroupValue.svg"
-          class="w-12 mr-4"
+          class="mt-1 mr-4 h-10 w-10 flex-shrink-0"
         />
-        <div class="w-full">
+        <div class="min-w-0 w-full">
           <h2
             v-if="skillsGroupValue.label"
-            class="text-lg font-semibold text-gray-900 mt-2 mb-4"
+            :id="`skills-group-${skillsGroupKey}`"
+            class="mt-1 mb-4 text-lg font-semibold text-gray-900"
           >
             {{ skillsGroupValue.label }}
           </h2>
-          <ProgressBar
-            v-for="(skill, index) in skillsGroupValue.items"
-            :key="index"
-            class="mb-4"
-            :label="skill.label"
-            :percentage="skill.percentage"
-          />
+          <ul
+            class="flex flex-wrap gap-2"
+            :aria-labelledby="skillsGroupValue.label ? `skills-group-${skillsGroupKey}` : undefined"
+          >
+            <li
+              v-for="skill in skillsGroupValue.items"
+              :key="skill.label"
+              class="rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-sm font-medium text-blue-800"
+            >
+              {{ skill.label }}
+            </li>
+          </ul>
         </div>
       </div>
     </div>
@@ -34,9 +40,8 @@
 import BriefcaseSvgIcon from '~/components/svgIcons/briefcase';
 import BrowserSvgIcon from '~/components/svgIcons/browser';
 import CodeSvgIcon from '~/components/svgIcons/code';
-import ColoursSvgIcon from '~/components/svgIcons/colours';
 import LaptopSvgIcon from '~/components/svgIcons/laptop';
-import ProgressBar from '~/components/progress-bars/progress-bar';
+import UserSvgIcon from '~/components/svgIcons/user';
 
 export default {
   name: 'SkillsItem',
@@ -44,9 +49,8 @@ export default {
     BriefcaseSvgIcon,
     BrowserSvgIcon,
     CodeSvgIcon,
-    ColoursSvgIcon,
     LaptopSvgIcon,
-    ProgressBar,
+    UserSvgIcon,
   },
   props: {
     skills: {

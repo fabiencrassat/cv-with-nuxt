@@ -4,6 +4,14 @@ import CurriculumVitae, { Tools } from '../../app/lib/curriculumVitae';
 it('localizes nested experience values from their nearest translation fields', () => {
   const curriculum = new CurriculumVitae('en');
 
+  expect(curriculum.getLastJob())
+    .toBe('Senior Software & AI Engineer\nDeveloper Productivity | Product Engineering | Innovation');
+  expect(curriculum.getPresentation()).toBe(
+    'Senior Software & AI Engineer with 20 years of experience across software development, architecture, DevOps and technical leadership.\n'
+    + 'Passionate about building innovative products, automation and developer experience, I design and develop solutions that improve user experience and engineering productivity, leveraging agentic AI and modern software engineering practices.\n'
+    + 'My combined background in software engineering and technical coaching enables me to contribute across the entire product development lifecycle, from rapid experimentation to production, while fostering knowledge sharing and technical excellence.',
+  );
+
   const experiences = curriculum.getExperiences();
   const experience = experiences.ReacteevBPSSCraftCoach as {
     tags: string[];
@@ -63,6 +71,13 @@ it('localizes nested experience values from their nearest translation fields', (
   ]);
 
   const frenchExperiences = new CurriculumVitae('fr').getExperiences();
+  expect(new CurriculumVitae('fr').getLastJob())
+    .toBe('Ingénieur logiciel senior & IA\nProductivité des développeurs | Ingénierie produit | Innovation');
+  expect(new CurriculumVitae('fr').getPresentation()).toBe(
+    'Ingénieur logiciel senior avec 20 ans d\'expérience, combinant développement, architecture logicielle, DevOps et leadership technique.\n'
+    + 'Passionné par la création de produits, l\'innovation et l\'automatisation, je conçois et développe des solutions qui améliorent l\'expérience utilisateur et la productivité des équipes d\'ingénierie, notamment grâce à l\'intelligence artificielle agentique.\n'
+    + 'Ma double expérience d\'ingénieur et de coach technique me permet d\'intervenir sur l\'ensemble du cycle de création d\'un produit, de l\'expérimentation à son industrialisation, tout en favorisant la transmission des connaissances et la collaboration.',
+  );
   const reacteevCloudFrench = frenchExperiences.ReacteevDevOpsKubernetes as {
     impacts: { metric: string; description: string }[];
   };
@@ -360,6 +375,134 @@ it('localizes nested experience values from their nearest translation fields', (
     position: 'Product Owner, Enrichment Office',
     quote: '“Fabien supported us effectively throughout our product work. He adapts to the situation and approaches topics with openness and strong listening skills. His experience as a developer gives him credibility, and his advice is carefully considered.”',
   });
+});
+
+it('returns localized skill groups with the requested competencies', () => {
+  const englishSkills = new CurriculumVitae('en').getSkills();
+  const frenchSkills = new CurriculumVitae('fr').getSkills();
+
+  expect(Object.values(englishSkills).map(group => group.label)).toEqual(expect.arrayContaining([
+    'Software Engineering',
+    'Agentic AI & Automation',
+    'DevOps, Cloud & Developer Experience',
+    'Product & Innovation',
+    'Technical Leadership',
+    'Risk, Governance & Business Processes',
+    'Software & Design Tools',
+  ]));
+  expect(Object.values(frenchSkills).map(group => group.label)).toEqual(expect.arrayContaining([
+    'Ingénierie logicielle',
+    'IA agentique et automatisation',
+    'DevOps, Cloud et expérience développeur',
+    'Produit et innovation',
+    'Leadership technique',
+    'Risques, gouvernance et processus métier',
+    'Outils logiciels et de conception',
+  ]));
+
+  const allEnglishSkills = Object.values(englishSkills)
+    .flatMap(group => group.items.map(skill => skill.label));
+  expect(allEnglishSkills).toEqual(expect.arrayContaining([
+    'Python',
+    'TypeScript',
+    'ReactJS',
+    'Web Development',
+    'Shell',
+    'Software Architecture',
+    'Java',
+    'HTML',
+    'CSS',
+    'JavaScript',
+    'Node.js',
+    'Vue.js',
+    'Enablon',
+    'LangGraph',
+    'LLM',
+    'AI agents',
+    'Cursor',
+    'Claude Cowork',
+    'Kubernetes',
+    'Helm',
+    'GitLab',
+    'GitHub',
+    'Git',
+    'Jenkins',
+    'CI/CD',
+    'VS Code',
+    'Lean Startup',
+    'UX',
+    'Prototyping',
+    'Automation',
+    'Product Ownership',
+    'Product Strategy and Innovation',
+    'Project Management and Delivery',
+    'Pre-sales and Customer Relations',
+    'Coaching',
+    'Mentoring',
+    'Training',
+    'Craftsmanship',
+    'Collaboration',
+    'Coaching and transformation',
+    'Training and Education',
+    'Hierarchical Management',
+    'Project Management and Delivery',
+    'Software Solution Architecture',
+    'Software Project Management',
+    'Software Design',
+    'Enterprise Software',
+    'Agile',
+    'Scrum',
+    'Kanban',
+    'C',
+    'Database (Access, PL/SQL, Oracle)',
+    'Visual Basic',
+    'Assembler',
+    'TeX',
+    'MediaWiki',
+    'Symfony 2',
+    'Meteor',
+    'jQuery',
+    'Computer Networking',
+    'Prolog',
+    'Interpreters (Lex, Yacc)',
+    'Word',
+    'Excel',
+    'PowerPoint',
+    'Photoshop CS',
+    'Maple',
+    'MATLAB',
+    'LabVIEW',
+    'LabCVI',
+    'Aphelion',
+    'AutoCAD',
+    'Quark',
+    'Illustrator CS',
+    'PSpice',
+    'Microsoft Windows',
+    'Risk Governance',
+    'Internal and Continuous Control',
+    'Audit',
+    'Business Continuity Plans',
+    'Action Plans',
+    'Approval Processes',
+    'Incident Management',
+    'Delegation of Authorities and Signatures',
+  ]));
+  expect(Object.values(frenchSkills).flatMap(group => group.items.map(skill => skill.label)))
+    .toEqual(expect.arrayContaining([
+      'Développement Web',
+      'Agents IA',
+      'Prototypage',
+      'Automatisation',
+      'Mentorat',
+      'Coaching et transformation',
+      'Formation et pédagogie',
+      'Gouvernance des risques',
+      'Contrôle interne et permanent',
+      'Plans de continuité d’activité',
+      'Délégation des autorisations et des signatures',
+    ]));
+  expect(englishSkills.softwareEngineering?.items[0]).toEqual({ label: 'Python' });
 });
 
 it('covers localized, array, cross-reference and plain values', () => {

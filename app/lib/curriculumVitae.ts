@@ -56,7 +56,7 @@ interface ICurriculumVitae {
     };
   };
   lookingFor: {
-    experience: ICrossRef;
+    experience: ICrossRef | ILang;
     presentation: ILang;
   };
   experiences: {
@@ -89,7 +89,6 @@ interface ICurriculumVitae {
       label: ILang;
       svg: string;
       items: {
-        percentage: number;
         name: ILang;
       }[];
     };
@@ -241,7 +240,6 @@ export default class CurriculumVitae {
       label: string;
       svg: string;
       items: {
-        percentage: number;
         label: string;
       }[];
     }> = {};
@@ -249,7 +247,6 @@ export default class CurriculumVitae {
       result[skillsGroupKey] = {
         items: skillGroup.items.map(item => ({
           label: Tools.getLangValue(item.name, this.lang),
-          percentage: item.percentage,
         })),
         label: Tools.getLangValue(skillGroup.label, this.lang),
         svg: skillGroup.svg,

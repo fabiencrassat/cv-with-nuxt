@@ -65,11 +65,12 @@
   },
   "lookingFor": {
     "experience": {
-      "crossref": "curriculumVitae.experiences.Reacteev.job"
+      "fr": "Ingénieur logiciel senior & IA\nProductivité des développeurs | Ingénierie produit | Innovation",
+      "en": "Senior Software & AI Engineer\nDeveloper Productivity | Product Engineering | Innovation"
     },
     "presentation": {
-      "fr": "Mon parcours et mes expériences montrent une solide expertise en Agile, Lean Startup et DevOps, ainsi qu’un engagement dans la formation, que ce soit en entreprise ou à l’université. Je combine des compétences techniques et des capacités de coaching, tout en restant à la pointe des méthodologies et certifications agiles. Mes centres d’intérêt, variés et éclectiques, montrent une personnalité curieuse et passionnée par l’exploration du monde et des technologies.",
-      "en": "My background and experience demonstrate solid expertise in Agile, Lean Startup and DevOps, as well as a commitment to training, both in companies and at universities. I combine technical skills with coaching capabilities, while remaining at the cutting edge of agile methodologies and certifications. My varied and eclectic interests reflect a curious personality with a passion for exploring the world and technologies."
+      "fr": "Ingénieur logiciel senior avec 20 ans d'expérience, combinant développement, architecture logicielle, DevOps et leadership technique.\nPassionné par la création de produits, l'innovation et l'automatisation, je conçois et développe des solutions qui améliorent l'expérience utilisateur et la productivité des équipes d'ingénierie, notamment grâce à l'intelligence artificielle agentique.\nMa double expérience d'ingénieur et de coach technique me permet d'intervenir sur l'ensemble du cycle de création d'un produit, de l'expérimentation à son industrialisation, tout en favorisant la transmission des connaissances et la collaboration.",
+      "en": "Senior Software & AI Engineer with 20 years of experience across software development, architecture, DevOps and technical leadership.\nPassionate about building innovative products, automation and developer experience, I design and develop solutions that improve user experience and engineering productivity, leveraging agentic AI and modern software engineering practices.\nMy combined background in software engineering and technical coaching enables me to contribute across the entire product development lifecycle, from rapid experimentation to production, while fostering knowledge sharing and technical excellence."
     }
   },
   "experiences": {
@@ -2284,85 +2285,372 @@
     }
   },
   "skills": {
-    "chatgpt": {
+    "softwareEngineering": {
       "label": {
-        "fr": "",
-        "en": ""
+        "fr": "Ingénierie logicielle",
+        "en": "Software Engineering"
       },
-      "svg": "ColoursSvgIcon",
+      "svg": "CodeSvgIcon",
       "items": [
         {
-          "percentage": 95,
           "name": {
-            "fr": "Coaching et transformation",
-            "en": "Coaching and transformation"
+            "fr": "Python",
+            "en": "Python"
           }
         },
         {
-          "percentage": 95,
           "name": {
-            "fr": "Formation et pédagogie",
-            "en": "Training and Education"
+            "fr": "TypeScript",
+            "en": "TypeScript"
           }
         },
         {
-          "percentage": 90,
           "name": {
-            "fr": "Leadership technique",
-            "en": "Technical Leadership"
+            "fr": "ReactJS",
+            "en": "ReactJS"
           }
         },
         {
-          "percentage": 85,
+          "name": {
+            "fr": "Développement Web",
+            "en": "Web Development"
+          }
+        },
+        {
+          "name": {
+            "fr": "Shell",
+            "en": "Shell"
+          }
+        },
+        {
           "name": {
             "fr": "Architecture logicielle",
             "en": "Software Architecture"
           }
         },
         {
-          "percentage": 85,
           "name": {
-            "fr": "Gestion de projets et delivery",
-            "en": "Project Management and Delivery"
+            "fr": "Java",
+            "en": "Java"
           }
         },
         {
-          "percentage": 80,
           "name": {
-            "fr": "Développement logiciel",
-            "en": "Software Development"
+            "fr": "HTML",
+            "en": "HTML"
           }
         },
         {
-          "percentage": 80,
           "name": {
-            "fr": "DevOps et Cloud",
-            "en": "DevOps and Cloud"
+            "fr": "CSS",
+            "en": "CSS"
           }
         },
         {
-          "percentage": 75,
           "name": {
-            "fr": "IA agentique et automatisation",
-            "en": "Agentic AI and Automation"
+            "fr": "JavaScript",
+            "en": "JavaScript"
           }
         },
         {
-          "percentage": 75,
+          "name": {
+            "fr": "Node.js",
+            "en": "Node.js"
+          }
+        },
+        {
+          "name": {
+            "fr": "Vue.js",
+            "en": "Vue.js"
+          }
+        },
+        {
+          "name": {
+            "fr": "Enablon",
+            "en": "Enablon"
+          }
+        },
+        { "name": { "fr": "Architecture des solutions logicielles", "en": "Software Solution Architecture" } },
+        { "name": { "fr": "Développement logiciel", "en": "Software Development" } },
+        { "name": { "fr": "Gestion de projets logiciels", "en": "Software Project Management" } },
+        { "name": { "fr": "Conception logicielle", "en": "Software Design" } },
+        { "name": { "fr": "Logiciels d’entreprise", "en": "Enterprise Software" } },
+        { "name": { "fr": "C", "en": "C" } },
+        { "name": { "fr": "Bases de données (Access, PL/SQL, Oracle)", "en": "Database (Access, PL/SQL, Oracle)" } },
+        { "name": { "fr": "Visual Basic", "en": "Visual Basic" } },
+        { "name": { "fr": "Assembleur", "en": "Assembler" } },
+        { "name": { "fr": "TeX", "en": "TeX" } },
+        { "name": { "fr": "MediaWiki", "en": "MediaWiki" } },
+        { "name": { "fr": "Symfony 2", "en": "Symfony 2" } },
+        { "name": { "fr": "Meteor", "en": "Meteor" } },
+        { "name": { "fr": "jQuery", "en": "jQuery" } },
+        { "name": { "fr": "Prolog", "en": "Prolog" } },
+        { "name": { "fr": "Interpréteurs (Lex, Yacc)", "en": "Interpreters (Lex, Yacc)" } }
+      ]
+    },
+    "agenticAi": {
+      "label": {
+        "fr": "IA agentique et automatisation",
+        "en": "Agentic AI & Automation"
+      },
+      "svg": "BrowserSvgIcon",
+      "items": [
+        {
+          "name": {
+            "fr": "LangGraph",
+            "en": "LangGraph"
+          }
+        },
+        {
+          "name": {
+            "fr": "LLM",
+            "en": "LLM"
+          }
+        },
+        {
+          "name": {
+            "fr": "Agents IA",
+            "en": "AI agents"
+          }
+        },
+        {
+          "name": {
+            "fr": "Cursor",
+            "en": "Cursor"
+          }
+        },
+        {
+          "name": {
+            "fr": "Claude Cowork",
+            "en": "Claude Cowork"
+          }
+        },
+        {
+          "name": {
+            "fr": "n8n",
+            "en": "n8n"
+          }
+        }
+      ]
+    },
+    "devopsDeveloperExperience": {
+      "label": {
+        "fr": "DevOps, Cloud et expérience développeur",
+        "en": "DevOps, Cloud & Developer Experience"
+      },
+      "svg": "LaptopSvgIcon",
+      "items": [
+        {
+          "name": {
+            "fr": "Kubernetes",
+            "en": "Kubernetes"
+          }
+        },
+        {
+          "name": {
+            "fr": "Helm",
+            "en": "Helm"
+          }
+        },
+        {
+          "name": {
+            "fr": "GitLab",
+            "en": "GitLab"
+          }
+        },
+        {
+          "name": {
+            "fr": "Jenkins",
+            "en": "Jenkins"
+          }
+        },
+        {
+          "name": {
+            "fr": "CI/CD",
+            "en": "CI/CD"
+          }
+        },
+        {
+          "name": {
+            "fr": "VS Code",
+            "en": "VS Code"
+          }
+        },
+        {
+          "name": {
+            "fr": "Git",
+            "en": "Git"
+          }
+        },
+        {
+          "name": {
+            "fr": "GitHub",
+            "en": "GitHub"
+          }
+        },
+        {
+          "name": {
+            "fr": "Linux",
+            "en": "Linux"
+          }
+        },
+        {
+          "name": {
+            "fr": "Microsoft Windows",
+            "en": "Microsoft Windows"
+          }
+        },
+        {
+          "name": {
+            "fr": "Réseaux informatiques",
+            "en": "Computer Networking"
+          }
+        }
+      ]
+    },
+    "productInnovation": {
+      "label": {
+        "fr": "Produit et innovation",
+        "en": "Product & Innovation"
+      },
+      "svg": "BriefcaseSvgIcon",
+      "items": [
+        {
+          "name": {
+            "fr": "Lean Startup",
+            "en": "Lean Startup"
+          }
+        },
+        {
+          "name": {
+            "fr": "UX",
+            "en": "UX"
+          }
+        },
+        {
+          "name": {
+            "fr": "Prototypage",
+            "en": "Prototyping"
+          }
+        },
+        {
+          "name": {
+            "fr": "Automatisation",
+            "en": "Automation"
+          }
+        },
+        {
+          "name": {
+            "fr": "Product Ownership",
+            "en": "Product Ownership"
+          }
+        },
+        {
+          "name": {
+            "fr": "Design Thinking",
+            "en": "Design Thinking"
+          }
+        },
+        {
           "name": {
             "fr": "Stratégie produit et innovation",
             "en": "Product Strategy and Innovation"
           }
         },
         {
-          "percentage": 70,
+          "name": {
+            "fr": "Gestion de projets et delivery",
+            "en": "Project Management and Delivery"
+          }
+        },
+        {
+          "name": {
+            "fr": "Jira",
+            "en": "Jira"
+          }
+        },
+        {
+          "name": {
+            "fr": "MS Project",
+            "en": "MS Project"
+          }
+        },
+        {
           "name": {
             "fr": "Avant-vente et relation client",
             "en": "Pre-sales and Customer Relations"
           }
         },
         {
-          "percentage": 45,
+          "name": {
+            "fr": "Agile",
+            "en": "Agile"
+          }
+        },
+        {
+          "name": {
+            "fr": "Scrum",
+            "en": "Scrum"
+          }
+        },
+        {
+          "name": {
+            "fr": "Kanban",
+            "en": "Kanban"
+          }
+        }
+      ]
+    },
+    "technicalLeadership": {
+      "label": {
+        "fr": "Leadership technique",
+        "en": "Technical Leadership"
+      },
+      "svg": "UserSvgIcon",
+      "items": [
+        {
+          "name": {
+            "fr": "Coaching",
+            "en": "Coaching"
+          }
+        },
+        {
+          "name": {
+            "fr": "Mentorat",
+            "en": "Mentoring"
+          }
+        },
+        {
+          "name": {
+            "fr": "Formation",
+            "en": "Training"
+          }
+        },
+        {
+          "name": {
+            "fr": "Craftsmanship",
+            "en": "Craftsmanship"
+          }
+        },
+        {
+          "name": {
+            "fr": "Collaboration",
+            "en": "Collaboration"
+          }
+        },
+        {
+          "name": {
+            "fr": "Coaching et transformation",
+            "en": "Coaching and transformation"
+          }
+        },
+        {
+          "name": {
+            "fr": "Formation et pédagogie",
+            "en": "Training and Education"
+          }
+        },
+        {
           "name": {
             "fr": "Management hiérarchique",
             "en": "Hierarchical Management"
@@ -2370,168 +2658,43 @@
         }
       ]
     },
-    "working": {
+    "riskGovernance": {
       "label": {
-        "fr": "Méthode de travail",
-        "en": "Way of working"
+        "fr": "Risques, gouvernance et processus métier",
+        "en": "Risk, Governance & Business Processes"
       },
       "svg": "BriefcaseSvgIcon",
       "items": [
-        {
-          "percentage": 90,
-          "name": {
-            "fr": "Agile, SCRUM, Kanban, DevOps, Craftsmanship",
-            "en": "Agile, SCRUM, Kanban, DevOps, Craftsmanship"
-          }
-        },
-        {
-          "percentage": 60,
-          "name": {
-            "fr": "Lean Startup, Design Thinking",
-            "en": "Lean Startup, Design Thinking"
-          }
-        }
+        { "name": { "fr": "Gouvernance des risques", "en": "Risk Governance" } },
+        { "name": { "fr": "Contrôle interne et permanent", "en": "Internal and Continuous Control" } },
+        { "name": { "fr": "Audit", "en": "Audit" } },
+        { "name": { "fr": "Plans de continuité d’activité", "en": "Business Continuity Plans" } },
+        { "name": { "fr": "Plans d’action", "en": "Action Plans" } },
+        { "name": { "fr": "Circuits d’approbation", "en": "Approval Processes" } },
+        { "name": { "fr": "Gestion des incidents", "en": "Incident Management" } },
+        { "name": { "fr": "Délégation des autorisations et des signatures", "en": "Delegation of Authorities and Signatures" } }
       ]
     },
-    "functional": {
+    "softwareTools": {
       "label": {
-        "fr": "Fonctionnel",
-        "en": "Functional"
-      },
-      "svg": "ColoursSvgIcon",
-      "items": [
-        {
-          "percentage": 90,
-          "name": {
-            "fr": "Développement de logiciels, Gestion de projets logiciels, Architecture des solutions logicielles, Ingénierie logicielle, Conception logicielle, Logiciels d’entreprise",
-            "en": "Software Development, Software Project Management, Software Solution Architecture, Software Engineering, Software Design, Enterprise Software"
-          }
-        },
-        {
-          "percentage": 70,
-          "name": {
-            "fr": "Gouvernance des Risques, Contrôle Interne et Permanent, Audit, Plans de continuité d’activités",
-            "en": "Risk Governance, Internal and Continuous Control, Audit, Business Continuity Management"
-          }
-        },
-        {
-          "percentage": 50,
-          "name": {
-            "fr": "Plan d’action, Circuit d’approbation",
-            "en": "Action Plan, Approval Process"
-          }
-        },
-        {
-          "percentage": 40,
-          "name": {
-            "fr": "Management des incidents, Délégation des autorisations et des signatures",
-            "en": "Event Management, Authorized and Sign Management"
-          }
-        }
-      ]
-    },
-    "languages": {
-      "label": {
-        "fr": "Langages",
-        "en": "Languages"
-      },
-      "svg": "CodeSvgIcon",
-      "items": [
-        {
-          "percentage": 90,
-          "name": {
-            "fr": "Enablon, Développement Web",
-            "en": "Enablon, Web Development"
-          }
-        },
-        {
-          "percentage": 80,
-          "name": {
-            "fr": "HTML, CSS, JavaScript",
-            "en": "HTML, CSS, JavaScript"
-          }
-        },
-        {
-          "percentage": 60,
-          "name": {
-            "fr": "Java, Python, Shell",
-            "en": "Java, Python, Shell"
-          }
-        },
-        {
-          "percentage": 40,
-          "name": {
-            "fr": "C, Data Base (Access, PL/SQL, Oracle), Visual Basic, Assembler, TeX, Media Wiki, Symfony2, NodeJS, Meteor, jQuery",
-            "en": "C, Data Base (Access, PL/SQL, Oracle), Visual Basic, Assembler, TeX, Media Wiki, Symfony2, NodeJS, Meteor, jQuery"
-          }
-        },
-        {
-          "percentage": 40,
-          "name": {
-            "fr": "Network, Prolog, Interpreter (Lex, Yacc)",
-            "en": "Network, Prolog, Interpreter (Lex, Yacc)"
-          }
-        }
-      ]
-    },
-    "softwares": {
-      "label": {
-        "fr": "Logiciels",
-        "en": "Softwares"
+        "fr": "Outils logiciels et de conception",
+        "en": "Software & Design Tools"
       },
       "svg": "BrowserSvgIcon",
       "items": [
-        {
-          "percentage": 90,
-          "name": {
-            "fr": "Jira, GitLab, GitHub, Word, Excel, PowerPoint, GIT",
-            "en": "Jira, GitLab, GitHub, Word, Excel, PowerPoint, GIT"
-          }
-        },
-        {
-          "percentage": 70,
-          "name": {
-            "fr": "Helm, Kubernetes",
-            "en": "Helm, Kubernetes"
-          }
-        },
-        {
-          "percentage": 40,
-          "name": {
-            "fr": "Photoshop CS, MS Project",
-            "en": "Photoshop CS, MS Project"
-          }
-        },
-        {
-          "percentage": 20,
-          "name": {
-            "fr": "Maple, Matlab, LabView, LabCVI, Aphelion, AutoCAD, Quark, Illustrator CS, Pspice",
-            "en": "Maple, Matlab, LabView, LabCVI, Aphelion, AutoCAD, Quark, Illustrator CS, Pspice"
-          }
-        }
-      ]
-    },
-    "environments": {
-      "label": {
-        "fr": "Environnements",
-        "en": "Environments"
-      },
-      "svg": "LaptopSvgIcon",
-      "items": [
-        {
-          "percentage": 80,
-          "name": {
-            "fr": "Microsoft Windows",
-            "en": "Microsoft Windows"
-          }
-        },
-        {
-          "percentage": 40,
-          "name": {
-            "fr": "Linux",
-            "en": "Linux"
-          }
-        }
+        { "name": { "fr": "Word", "en": "Word" } },
+        { "name": { "fr": "Excel", "en": "Excel" } },
+        { "name": { "fr": "PowerPoint", "en": "PowerPoint" } },
+        { "name": { "fr": "Photoshop CS", "en": "Photoshop CS" } },
+        { "name": { "fr": "Maple", "en": "Maple" } },
+        { "name": { "fr": "MATLAB", "en": "MATLAB" } },
+        { "name": { "fr": "LabVIEW", "en": "LabVIEW" } },
+        { "name": { "fr": "LabCVI", "en": "LabCVI" } },
+        { "name": { "fr": "Aphelion", "en": "Aphelion" } },
+        { "name": { "fr": "AutoCAD", "en": "AutoCAD" } },
+        { "name": { "fr": "Quark", "en": "Quark" } },
+        { "name": { "fr": "Illustrator CS", "en": "Illustrator CS" } },
+        { "name": { "fr": "PSpice", "en": "PSpice" } }
       ]
     }
   },

@@ -131,11 +131,11 @@ export default {
             Paris
           </span>
           &nbsp;/&nbsp;
-          <span class="text-lg text-blue-700 italic">
+          <span class="text-lg font-semibold text-blue-700 not-italic whitespace-pre-line">
             {{ curriculumVitae.getLastJob() }}
           </span>
         </p>
-        <p class="text-justify">
+        <p class="text-justify whitespace-pre-line">
           {{ curriculumVitae.getPresentation() }}
         </p>
       </section>
