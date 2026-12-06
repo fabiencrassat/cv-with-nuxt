@@ -122,6 +122,7 @@
       }
     },
     "ReacteevBnppRiskIADev": {
+      "version": "V2",
       "date": {
         "fr": "Juillet 2025 - Aujourd’hui",
         "en": "July 2025 - Present"
@@ -134,20 +135,60 @@
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Conception et développement de pipelines et agents IA pour automatiser des processus complexes.",
-          "Migration assistée par IA d’un système critique de gestion des risques en production, représentant environ 2,5 millions de lignes de code, de Jython/Python 2 et Java vers Python 3.11.",
-          "Conception d’un pipeline de migration par IA capable d’analyser et transformer progressivement le code tout en conservant sa structure et son comportement fonctionnel.",
-          "Travail réalisé avec une exigence forte de fiabilité, traçabilité et non-régression, le système constituant un composant central de la gestion des risques en production."
-        ],
-        "en": [
-          "Design and development of AI pipelines and agents to automate complex processes.",
-          "AI-assisted migration of a critical production risk management system, representing approximately 2.5 million lines of code, from Jython/Python 2 and Java to Python 3.11.",
-          "Design of an AI migration pipeline capable of progressively analysing and transforming code while preserving its structure and functional behaviour.",
-          "Work carried out with strong requirements for reliability, traceability and regression prevention, as the system is a central component of production risk management."
-        ]
-      }
+      "client": {
+        "fr": "BNPP Risk",
+        "en": "BNPP Risk"
+      },
+      "summary": {
+        "fr": "Développement de pipelines et d’agents IA pour automatiser des processus complexes et migrer un système critique de gestion des risques.",
+        "en": "Developed AI pipelines and agents to automate complex processes and migrate a critical risk management system."
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Migration d’un système critique de gestion des risques",
+            "en": "Migration of a critical risk management system"
+          },
+          "details": [
+            {
+              "fr": "Migration assistée par IA d’un système en production de Jython/Python 2 et Java vers Python 3.11.",
+              "en": "AI-assisted migration of a production system from Jython/Python 2 and Java to Python 3.11."
+            },
+            {
+              "fr": "Conception d’un pipeline IA capable d’analyser et de transformer progressivement le code tout en préservant sa structure et son comportement fonctionnel.",
+              "en": "Designed an AI migration pipeline to progressively analyse and transform code while preserving its structure and functional behaviour."
+            },
+            {
+              "fr": "Exigences élevées de fiabilité, de traçabilité et de non-régression pour un composant central de la gestion des risques en production.",
+              "en": "High reliability, traceability and regression-prevention requirements for a core production risk management component."
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Pipelines et agents IA",
+            "en": "AI pipelines and agents"
+          },
+          "details": [
+            {
+              "fr": "Conception et développement de solutions pour automatiser des processus complexes.",
+              "en": "Designed and developed solutions to automate complex processes."
+            }
+          ]
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "2,5 M",
+            "en": "2.5M"
+          },
+          "description": {
+            "fr": "Lignes de code concernées par un projet de migration IA",
+            "en": "Lines of code involved in an AI migration project"
+          }
+        }
+      ]
     },
     "ReacteevDevOpsKubernetes": {
       "version": "V2",
@@ -302,6 +343,16 @@
             "fr": "Sécurité (Traefik + M365), observabilité (Grafana) et architecture scalable (micro-services)",
             "en": "Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)"
           }
+        },
+        {
+          "metric": {
+            "fr": "≈ 30",
+            "en": "≈ 30"
+          },
+          "description": {
+            "fr": "Namespaces Kubernetes administrés chez Reacteev",
+            "en": "Kubernetes namespaces administered at Reacteev"
+          }
         }
       ]
     },
@@ -334,6 +385,7 @@
       }
     },
     "ReacteevIaAutomation": {
+      "version": "V2",
       "date": {
         "fr": "2024 - 2025",
         "en": "2024 - 2025"
@@ -342,20 +394,64 @@
         "fr": "IA & automatisation",
         "en": "AI & automation"
       },
+      "duration": {
+        "fr": "18 mois",
+        "en": "18 months"
+      },
       "jobImage": "/img/experiences/ia-automation.webp",
       "society": {
         "crossref": "societies.reacteev"
       },
-      "missions": {
-        "fr": [
-          "Conception avec l’équipe Reacteev d’un site web de génération automatisée de dossiers de compétences : analyse de CV PDF ou Word par IA, extraction des compétences et expériences, puis génération d’un dossier conforme au modèle et à la charte graphique Reacteev. Temps de production réduit de 2 à 3 heures à environ 15 minutes, avec un document directement exploitable après ajout de la photo.",
-          "Conception avec les collaborateurs Reacteev, sous n8n, d’un générateur de contenus éditoriaux par IA capable de transformer un article ou une idée en contenus adaptés au support choisi, notamment LinkedIn ou le site web Reacteev. Solution utilisée pendant environ un an."
-        ],
-        "en": [
-          "Co-designed with the Reacteev team a web application for automated skills dossier generation: AI analysis of PDF or Word CVs, extraction of skills and experience, then generation of a dossier compliant with the Reacteev template and visual identity. Production time reduced from 2 to 3 hours to approximately 15 minutes, with a document ready for use after adding the photo.",
-          "Co-designed with Reacteev colleagues, using n8n, an AI editorial content generator able to transform an article or an idea into content adapted to the selected channel, particularly LinkedIn or the Reacteev website. The solution was used for approximately one year."
-        ]
-      }
+      "client": {
+        "fr": "REACTEEV",
+        "en": "REACTEEV"
+      },
+      "summary": {
+        "fr": "Conception de solutions d’automatisation par l’IA : génération de dossiers de compétences à partir de CV et création de contenus éditoriaux avec n8n.",
+        "en": "Designed AI-powered automation solutions: skills dossiers generated from CVs and editorial content created with n8n."
+      },
+      "achievements": [
+        {
+          "title": {
+            "fr": "Génération automatisée de dossiers de compétences",
+            "en": "Automated skills dossier generation"
+          },
+          "details": [
+            {
+              "fr": "Analyse de CV PDF ou Word par IA, extraction des compétences et expériences, puis génération d’un dossier conforme au modèle et à la charte graphique Reacteev.",
+              "en": "AI analysis of PDF or Word CVs, extraction of skills and experience, then generation of a dossier compliant with the Reacteev template and visual identity."
+            },
+            {
+              "fr": "Document directement exploitable après ajout de la photo.",
+              "en": "Document ready for use after adding the photo."
+            }
+          ]
+        },
+        {
+          "title": {
+            "fr": "Générateur de contenus éditoriaux par IA",
+            "en": "AI editorial content generator"
+          },
+          "details": [
+            {
+              "fr": "Conçu avec les collaborateurs Reacteev sous n8n, il transforme un article ou une idée en contenus adaptés au support choisi, notamment LinkedIn ou le site web Reacteev. Solution utilisée pendant environ un an.",
+              "en": "Co-designed with Reacteev colleagues using n8n, it transforms an article or idea into content adapted to the selected channel, particularly LinkedIn or the Reacteev website. The solution was used for approximately one year."
+            }
+          ]
+        }
+      ],
+      "impacts": [
+        {
+          "metric": {
+            "fr": "90 %",
+            "en": "90%"
+          },
+          "description": {
+            "fr": "Temps de production d’un dossier de compétences grâce à l’IA. De 2-3 heures à 15 minutes.",
+            "en": "Time to produce an AI-generated skills dossier. From 2-3 hours down to 15 minutes."
+          }
+        }
+      ]
     },
     "ReacteevIfcamLcl": {
       "date": {

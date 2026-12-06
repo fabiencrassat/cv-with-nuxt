@@ -272,20 +272,66 @@ exports[`can mount an app with /en/fabien route 1`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 lg:flex">
-            <div class="h-48 lg:h-auto lg:w-64 flex-none bg-cover rounded-t lg:rounded-t-none lg:rounded-l text-center overflow-hidden bg-center" style="background-image: url(&quot;/img/experiences/BNPP.webp&quot;);" title="AI Agent Developer"></div>
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
+            <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <p class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                  </svg> July 2025 - Present</p>
-                <div class="font-bold text-xl mb-2">AI Agent Developer</div>
-                <ul class="text-gray-700 text-base">
-                  <li>Design and development of AI pipelines and agents to automate complex processes.</li>
-                  <li>AI-assisted migration of a critical production risk management system, representing approximately 2.5 million lines of code, from Jython/Python 2 and Java to Python 3.11.</li>
-                  <li>Design of an AI migration pipeline capable of progressively analysing and transforming code while preserving its structure and functional behaviour.</li>
-                  <li>Work carried out with strong requirements for reliability, traceability and regression prevention, as the system is a central component of production risk management.</li>
-                </ul>
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
+                    <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/BNPP.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
+                    <div data-v-5c5c946d="" class="space-y-5">
+                      <header data-v-5c5c946d="" class="space-y-3">
+                        <div data-v-5c5c946d="">
+                          <p data-v-5c5c946d="" class="text-xs font-bold uppercase tracking-widest text-blue-700">BNPP Risk</p>
+                          <h2 data-v-5c5c946d="" class="mb-2 text-xl font-bold">AI Agent Developer</h2>
+                        </div>
+                        <div data-v-5c5c946d="" class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                          <p data-v-5c5c946d="" class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                              <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                            </svg> July 2025 - Present</p>
+                          <!--v-if-->
+                        </div>
+                        <p data-v-5c5c946d="" class="text-gray-700">Developed AI pipelines and agents to automate complex processes and migrate a critical risk management system.</p>
+                      </header>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
+                      </svg></button>
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5" hidden="">
+                      <section data-v-5c5c946d="" aria-label="experiences.achievements">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
+                        <ul data-v-5c5c946d="" class="space-y-3">
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">Migration of a critical risk management system</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">AI-assisted migration of a production system from Jython/Python 2 and Java to Python 3.11.</li>
+                              <li data-v-5c5c946d="">Designed an AI migration pipeline to progressively analyse and transform code while preserving its structure and functional behaviour.</li>
+                              <li data-v-5c5c946d="">High reliability, traceability and regression-prevention requirements for a core production risk management component.</li>
+                            </ul>
+                          </li>
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">AI pipelines and agents</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">Designed and developed solutions to automate complex processes.</li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </section>
+                      <section data-v-5c5c946d="" aria-label="experiences.impacts">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.impacts</h3>
+                        <ul data-v-5c5c946d="" class="grid gap-3 sm:grid-cols-2">
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">2.5M</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Lines of code involved in an AI migration project</p>
+                          </li>
+                        </ul>
+                      </section>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                </article>
               </div><a href="https://reacteev.com/" target="_blank" rel="noopener noreferrer" class="p-4 hover:bg-blue-100">
                 <div class="flex items-center"><img class="w-10 h-10 mr-4" height="40" width="40" src="/img/societies/reacteev.png" alt="Reacteev" title="Reacteev">
                   <div class="text-sm">
@@ -324,10 +370,10 @@ exports[`can mount an app with /en/fabien route 1`] = `
                       </ul>
                     </div>
                   </div>
-                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-1"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
                       </svg></button>
-                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5" hidden="">
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-1" class="experience-details mt-5 space-y-5" hidden="">
                       <section data-v-5c5c946d="" aria-label="experiences.achievements">
                         <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
                         <ul data-v-5c5c946d="" class="space-y-3">
@@ -382,6 +428,10 @@ exports[`can mount an app with /en/fabien route 1`] = `
                           <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
                             <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">3 key pillars</p>
                             <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)</p>
+                          </li>
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">≈ 30</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Kubernetes namespaces administered at Reacteev</p>
                           </li>
                         </ul>
                       </section>
@@ -1103,20 +1153,66 @@ exports[`can mount an app with /en/fabien route 2`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 lg:flex">
-            <div class="h-48 lg:h-auto lg:w-64 flex-none bg-cover rounded-t lg:rounded-t-none lg:rounded-l text-center overflow-hidden bg-center" style="background-image: url(&quot;/img/experiences/BNPP.webp&quot;);" title="AI Agent Developer"></div>
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
+            <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <p class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                  </svg> July 2025 - Present</p>
-                <div class="font-bold text-xl mb-2">AI Agent Developer</div>
-                <ul class="text-gray-700 text-base">
-                  <li>Design and development of AI pipelines and agents to automate complex processes.</li>
-                  <li>AI-assisted migration of a critical production risk management system, representing approximately 2.5 million lines of code, from Jython/Python 2 and Java to Python 3.11.</li>
-                  <li>Design of an AI migration pipeline capable of progressively analysing and transforming code while preserving its structure and functional behaviour.</li>
-                  <li>Work carried out with strong requirements for reliability, traceability and regression prevention, as the system is a central component of production risk management.</li>
-                </ul>
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
+                    <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/BNPP.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
+                    <div data-v-5c5c946d="" class="space-y-5">
+                      <header data-v-5c5c946d="" class="space-y-3">
+                        <div data-v-5c5c946d="">
+                          <p data-v-5c5c946d="" class="text-xs font-bold uppercase tracking-widest text-blue-700">BNPP Risk</p>
+                          <h2 data-v-5c5c946d="" class="mb-2 text-xl font-bold">AI Agent Developer</h2>
+                        </div>
+                        <div data-v-5c5c946d="" class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                          <p data-v-5c5c946d="" class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                              <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                            </svg> July 2025 - Present</p>
+                          <!--v-if-->
+                        </div>
+                        <p data-v-5c5c946d="" class="text-gray-700">Developed AI pipelines and agents to automate complex processes and migrate a critical risk management system.</p>
+                      </header>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="true" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.hideDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
+                      </svg></button>
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5">
+                      <section data-v-5c5c946d="" aria-label="experiences.achievements">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
+                        <ul data-v-5c5c946d="" class="space-y-3">
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">Migration of a critical risk management system</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">AI-assisted migration of a production system from Jython/Python 2 and Java to Python 3.11.</li>
+                              <li data-v-5c5c946d="">Designed an AI migration pipeline to progressively analyse and transform code while preserving its structure and functional behaviour.</li>
+                              <li data-v-5c5c946d="">High reliability, traceability and regression-prevention requirements for a core production risk management component.</li>
+                            </ul>
+                          </li>
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">AI pipelines and agents</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">Designed and developed solutions to automate complex processes.</li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </section>
+                      <section data-v-5c5c946d="" aria-label="experiences.impacts">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.impacts</h3>
+                        <ul data-v-5c5c946d="" class="grid gap-3 sm:grid-cols-2">
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">2.5M</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Lines of code involved in an AI migration project</p>
+                          </li>
+                        </ul>
+                      </section>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                </article>
               </div><a href="https://reacteev.com/" target="_blank" rel="noopener noreferrer" class="p-4 hover:bg-blue-100">
                 <div class="flex items-center"><img class="w-10 h-10 mr-4" height="40" width="40" src="/img/societies/reacteev.png" alt="Reacteev" title="Reacteev">
                   <div class="text-sm">
@@ -1155,10 +1251,10 @@ exports[`can mount an app with /en/fabien route 2`] = `
                       </ul>
                     </div>
                   </div>
-                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="true" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.hideDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-1"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
                       </svg></button>
-                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5">
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-1" class="experience-details mt-5 space-y-5" hidden="">
                       <section data-v-5c5c946d="" aria-label="experiences.achievements">
                         <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
                         <ul data-v-5c5c946d="" class="space-y-3">
@@ -1213,6 +1309,10 @@ exports[`can mount an app with /en/fabien route 2`] = `
                           <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
                             <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">3 key pillars</p>
                             <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)</p>
+                          </li>
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">≈ 30</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Kubernetes namespaces administered at Reacteev</p>
                           </li>
                         </ul>
                       </section>
@@ -1934,20 +2034,66 @@ exports[`can mount an app with /en/fabien route 3`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 lg:flex">
-            <div class="h-48 lg:h-auto lg:w-64 flex-none bg-cover rounded-t lg:rounded-t-none lg:rounded-l text-center overflow-hidden bg-center" style="background-image: url(&quot;/img/experiences/BNPP.webp&quot;);" title="AI Agent Developer"></div>
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
+            <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <p class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                  </svg> July 2025 - Present</p>
-                <div class="font-bold text-xl mb-2">AI Agent Developer</div>
-                <ul class="text-gray-700 text-base">
-                  <li>Design and development of AI pipelines and agents to automate complex processes.</li>
-                  <li>AI-assisted migration of a critical production risk management system, representing approximately 2.5 million lines of code, from Jython/Python 2 and Java to Python 3.11.</li>
-                  <li>Design of an AI migration pipeline capable of progressively analysing and transforming code while preserving its structure and functional behaviour.</li>
-                  <li>Work carried out with strong requirements for reliability, traceability and regression prevention, as the system is a central component of production risk management.</li>
-                </ul>
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
+                    <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/BNPP.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
+                    <div data-v-5c5c946d="" class="space-y-5">
+                      <header data-v-5c5c946d="" class="space-y-3">
+                        <div data-v-5c5c946d="">
+                          <p data-v-5c5c946d="" class="text-xs font-bold uppercase tracking-widest text-blue-700">BNPP Risk</p>
+                          <h2 data-v-5c5c946d="" class="mb-2 text-xl font-bold">AI Agent Developer</h2>
+                        </div>
+                        <div data-v-5c5c946d="" class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                          <p data-v-5c5c946d="" class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                              <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                            </svg> July 2025 - Present</p>
+                          <!--v-if-->
+                        </div>
+                        <p data-v-5c5c946d="" class="text-gray-700">Developed AI pipelines and agents to automate complex processes and migrate a critical risk management system.</p>
+                      </header>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="true" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.hideDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
+                      </svg></button>
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5">
+                      <section data-v-5c5c946d="" aria-label="experiences.achievements">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
+                        <ul data-v-5c5c946d="" class="space-y-3">
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">Migration of a critical risk management system</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">AI-assisted migration of a production system from Jython/Python 2 and Java to Python 3.11.</li>
+                              <li data-v-5c5c946d="">Designed an AI migration pipeline to progressively analyse and transform code while preserving its structure and functional behaviour.</li>
+                              <li data-v-5c5c946d="">High reliability, traceability and regression-prevention requirements for a core production risk management component.</li>
+                            </ul>
+                          </li>
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">AI pipelines and agents</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">Designed and developed solutions to automate complex processes.</li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </section>
+                      <section data-v-5c5c946d="" aria-label="experiences.impacts">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.impacts</h3>
+                        <ul data-v-5c5c946d="" class="grid gap-3 sm:grid-cols-2">
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">2.5M</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Lines of code involved in an AI migration project</p>
+                          </li>
+                        </ul>
+                      </section>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                </article>
               </div><a href="https://reacteev.com/" target="_blank" rel="noopener noreferrer" class="p-4 hover:bg-blue-100">
                 <div class="flex items-center"><img class="w-10 h-10 mr-4" height="40" width="40" src="/img/societies/reacteev.png" alt="Reacteev" title="Reacteev">
                   <div class="text-sm">
@@ -1986,10 +2132,10 @@ exports[`can mount an app with /en/fabien route 3`] = `
                       </ul>
                     </div>
                   </div>
-                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="true" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.hideDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-1"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
                       </svg></button>
-                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5">
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-1" class="experience-details mt-5 space-y-5" hidden="">
                       <section data-v-5c5c946d="" aria-label="experiences.achievements">
                         <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
                         <ul data-v-5c5c946d="" class="space-y-3">
@@ -2044,6 +2190,10 @@ exports[`can mount an app with /en/fabien route 3`] = `
                           <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
                             <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">3 key pillars</p>
                             <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)</p>
+                          </li>
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">≈ 30</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Kubernetes namespaces administered at Reacteev</p>
                           </li>
                         </ul>
                       </section>
@@ -2765,20 +2915,66 @@ exports[`can mount an app with /en/fabien route 4`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 lg:flex">
-            <div class="h-48 lg:h-auto lg:w-64 flex-none bg-cover rounded-t lg:rounded-t-none lg:rounded-l text-center overflow-hidden bg-center" style="background-image: url(&quot;/img/experiences/BNPP.webp&quot;);" title="AI Agent Developer"></div>
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
+            <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <p class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                  </svg> July 2025 - Present</p>
-                <div class="font-bold text-xl mb-2">AI Agent Developer</div>
-                <ul class="text-gray-700 text-base">
-                  <li>Design and development of AI pipelines and agents to automate complex processes.</li>
-                  <li>AI-assisted migration of a critical production risk management system, representing approximately 2.5 million lines of code, from Jython/Python 2 and Java to Python 3.11.</li>
-                  <li>Design of an AI migration pipeline capable of progressively analysing and transforming code while preserving its structure and functional behaviour.</li>
-                  <li>Work carried out with strong requirements for reliability, traceability and regression prevention, as the system is a central component of production risk management.</li>
-                </ul>
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
+                    <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/BNPP.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
+                    <div data-v-5c5c946d="" class="space-y-5">
+                      <header data-v-5c5c946d="" class="space-y-3">
+                        <div data-v-5c5c946d="">
+                          <p data-v-5c5c946d="" class="text-xs font-bold uppercase tracking-widest text-blue-700">BNPP Risk</p>
+                          <h2 data-v-5c5c946d="" class="mb-2 text-xl font-bold">AI Agent Developer</h2>
+                        </div>
+                        <div data-v-5c5c946d="" class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                          <p data-v-5c5c946d="" class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                              <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                            </svg> July 2025 - Present</p>
+                          <!--v-if-->
+                        </div>
+                        <p data-v-5c5c946d="" class="text-gray-700">Developed AI pipelines and agents to automate complex processes and migrate a critical risk management system.</p>
+                      </header>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="true" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.hideDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
+                      </svg></button>
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5">
+                      <section data-v-5c5c946d="" aria-label="experiences.achievements">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
+                        <ul data-v-5c5c946d="" class="space-y-3">
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">Migration of a critical risk management system</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">AI-assisted migration of a production system from Jython/Python 2 and Java to Python 3.11.</li>
+                              <li data-v-5c5c946d="">Designed an AI migration pipeline to progressively analyse and transform code while preserving its structure and functional behaviour.</li>
+                              <li data-v-5c5c946d="">High reliability, traceability and regression-prevention requirements for a core production risk management component.</li>
+                            </ul>
+                          </li>
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">AI pipelines and agents</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">Designed and developed solutions to automate complex processes.</li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </section>
+                      <section data-v-5c5c946d="" aria-label="experiences.impacts">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.impacts</h3>
+                        <ul data-v-5c5c946d="" class="grid gap-3 sm:grid-cols-2">
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">2.5M</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Lines of code involved in an AI migration project</p>
+                          </li>
+                        </ul>
+                      </section>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                </article>
               </div><a href="https://reacteev.com/" target="_blank" rel="noopener noreferrer" class="p-4 hover:bg-blue-100">
                 <div class="flex items-center"><img class="w-10 h-10 mr-4" height="40" width="40" src="/img/societies/reacteev.png" alt="Reacteev" title="Reacteev">
                   <div class="text-sm">
@@ -2817,10 +3013,10 @@ exports[`can mount an app with /en/fabien route 4`] = `
                       </ul>
                     </div>
                   </div>
-                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="true" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.hideDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-1"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
                       </svg></button>
-                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5">
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-1" class="experience-details mt-5 space-y-5" hidden="">
                       <section data-v-5c5c946d="" aria-label="experiences.achievements">
                         <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
                         <ul data-v-5c5c946d="" class="space-y-3">
@@ -2875,6 +3071,10 @@ exports[`can mount an app with /en/fabien route 4`] = `
                           <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
                             <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">3 key pillars</p>
                             <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)</p>
+                          </li>
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">≈ 30</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Kubernetes namespaces administered at Reacteev</p>
                           </li>
                         </ul>
                       </section>
@@ -3594,20 +3794,66 @@ exports[`can mount an app with /fr/fabien route 1`] = `
               </a>
             </div>
           </div>
-          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 lg:flex">
-            <div class="h-48 lg:h-auto lg:w-64 flex-none bg-cover rounded-t lg:rounded-t-none lg:rounded-l text-center overflow-hidden bg-center" style="background-image: url(&quot;/img/experiences/BNPP.webp&quot;);" title="Développeur d’Agents IA"></div>
+          <div class="max-w-sm w-full lg:max-w-full mb-4 last:mb-0 experience-card-v2">
+            <!--v-if-->
             <div class="bg-white rounded-b lg:rounded-b-none lg:rounded-r flex flex-col leading-normal lg:w-full">
               <div class="m-4">
-                <p class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
-                    <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
-                  </svg> Juillet 2025 - Aujourd’hui</p>
-                <div class="font-bold text-xl mb-2">Développeur d’Agents IA</div>
-                <ul class="text-gray-700 text-base">
-                  <li>Conception et développement de pipelines et agents IA pour automatiser des processus complexes.</li>
-                  <li>Migration assistée par IA d’un système critique de gestion des risques en production, représentant environ 2,5 millions de lignes de code, de Jython/Python 2 et Java vers Python 3.11.</li>
-                  <li>Conception d’un pipeline de migration par IA capable d’analyser et transformer progressivement le code tout en conservant sa structure et son comportement fonctionnel.</li>
-                  <li>Travail réalisé avec une exigence forte de fiabilité, traçabilité et non-régression, le système constituant un composant central de la gestion des risques en production.</li>
-                </ul>
+                <article data-v-5c5c946d="" class="experience-v2 space-y-5">
+                  <div data-v-5c5c946d="" class="experience-intro grid items-stretch gap-4 sm:grid-cols-[12rem_minmax(0,1fr)] experience-intro--with-image">
+                    <div data-v-5c5c946d="" class="min-h-40 overflow-hidden rounded-lg sm:min-h-0"><img data-v-5c5c946d="" src="/img/experiences/BNPP.webp" alt="" aria-hidden="true" class="h-full min-h-40 w-full object-cover sm:min-h-full"></div>
+                    <div data-v-5c5c946d="" class="space-y-5">
+                      <header data-v-5c5c946d="" class="space-y-3">
+                        <div data-v-5c5c946d="">
+                          <p data-v-5c5c946d="" class="text-xs font-bold uppercase tracking-widest text-blue-700">BNPP Risk</p>
+                          <h2 data-v-5c5c946d="" class="mb-2 text-xl font-bold">Développeur d’Agents IA</h2>
+                        </div>
+                        <div data-v-5c5c946d="" class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                          <p data-v-5c5c946d="" class="text-sm text-gray-700 flex"><svg aria-hidden="true" class="fill-current w-5 h-5 mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20">
+                              <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"></path>
+                            </svg> Juillet 2025 - Aujourd’hui</p>
+                          <!--v-if-->
+                        </div>
+                        <p data-v-5c5c946d="" class="text-gray-700">Développement de pipelines et d’agents IA pour automatiser des processus complexes et migrer un système critique de gestion des risques.</p>
+                      </header>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
+                      </svg></button>
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5" hidden="">
+                      <section data-v-5c5c946d="" aria-label="experiences.achievements">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
+                        <ul data-v-5c5c946d="" class="space-y-3">
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">Migration d’un système critique de gestion des risques</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">Migration assistée par IA d’un système en production de Jython/Python 2 et Java vers Python 3.11.</li>
+                              <li data-v-5c5c946d="">Conception d’un pipeline IA capable d’analyser et de transformer progressivement le code tout en préservant sa structure et son comportement fonctionnel.</li>
+                              <li data-v-5c5c946d="">Exigences élevées de fiabilité, de traçabilité et de non-régression pour un composant central de la gestion des risques en production.</li>
+                            </ul>
+                          </li>
+                          <li data-v-5c5c946d="">
+                            <h4 data-v-5c5c946d="" class="font-semibold text-blue-700">Pipelines et agents IA</h4>
+                            <ul data-v-5c5c946d="" class="mt-1 space-y-1 border-l-2 border-blue-100 pl-4 text-sm text-gray-700">
+                              <li data-v-5c5c946d="">Conception et développement de solutions pour automatiser des processus complexes.</li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </section>
+                      <section data-v-5c5c946d="" aria-label="experiences.impacts">
+                        <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.impacts</h3>
+                        <ul data-v-5c5c946d="" class="grid gap-3 sm:grid-cols-2">
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">2,5 M</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Lignes de code concernées par un projet de migration IA</p>
+                          </li>
+                        </ul>
+                      </section>
+                      <!--v-if-->
+                    </div>
+                  </div>
+                </article>
               </div><a href="https://reacteev.com/" target="_blank" rel="noopener noreferrer" class="p-4 hover:bg-blue-100">
                 <div class="flex items-center"><img class="w-10 h-10 mr-4" height="40" width="40" src="/img/societies/reacteev.png" alt="Reacteev" title="Reacteev">
                   <div class="text-sm">
@@ -3646,10 +3892,10 @@ exports[`can mount an app with /fr/fabien route 1`] = `
                       </ul>
                     </div>
                   </div>
-                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-0"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <div data-v-5c5c946d=""><button data-v-5c5c946d="" class="experience-details-toggle -mx-4 flex min-h-10 w-[calc(100%+2rem)] items-center justify-between border-y border-blue-200 bg-blue-50 px-4 py-2 text-left text-blue-900 transition-colors hover:bg-blue-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-700" type="button" aria-expanded="false" aria-controls="experience-details-v-0-0-0-1"><span data-v-5c5c946d="" class="experience-details-label min-w-0 flex-1 truncate whitespace-nowrap text-sm font-semibold">experiences.showDetails : experiences.achievements · experiences.impacts</span><svg data-v-5c5c946d="" aria-hidden="true" class="ml-3 h-5 w-5 shrink-0 transition-transform duration-200 ease-in-out" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path data-v-5c5c946d="" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m19 9-7 7-7-7"></path>
                       </svg></button>
-                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-0" class="experience-details mt-5 space-y-5" hidden="">
+                    <div data-v-5c5c946d="" id="experience-details-v-0-0-0-1" class="experience-details mt-5 space-y-5" hidden="">
                       <section data-v-5c5c946d="" aria-label="experiences.achievements">
                         <h3 data-v-5c5c946d="" class="mb-3 text-lg font-bold text-gray-900">experiences.achievements</h3>
                         <ul data-v-5c5c946d="" class="space-y-3">
@@ -3704,6 +3950,10 @@ exports[`can mount an app with /fr/fabien route 1`] = `
                           <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
                             <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">3 piliers clés</p>
                             <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Sécurité (Traefik + M365), observabilité (Grafana) et architecture scalable (micro-services)</p>
+                          </li>
+                          <li data-v-5c5c946d="" class="rounded-lg border border-blue-100 bg-blue-50 p-4">
+                            <p data-v-5c5c946d="" class="text-2xl font-bold leading-tight text-blue-800">≈ 30</p>
+                            <p data-v-5c5c946d="" class="mt-2 text-sm text-gray-700">Namespaces Kubernetes administrés chez Reacteev</p>
                           </li>
                         </ul>
                       </section>

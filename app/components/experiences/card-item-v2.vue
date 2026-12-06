@@ -32,7 +32,10 @@
 
           <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
             <CardDates :date="experience.date" />
-            <span class="rounded-full bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700">
+            <span
+              v-if="experience.duration"
+              class="rounded-full bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700"
+            >
               {{ experience.duration }}
             </span>
           </div>

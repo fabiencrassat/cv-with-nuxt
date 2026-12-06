@@ -56,7 +56,75 @@ it('localizes nested experience values from their nearest translation fields', (
       metric: '3 key pillars',
       description: 'Security (Traefik + M365), observability (Grafana) and scalable architecture (microservices)',
     },
+    {
+      metric: '≈ 30',
+      description: 'Kubernetes namespaces administered at Reacteev',
+    },
   ]);
+
+  const frenchExperiences = new CurriculumVitae('fr').getExperiences();
+  const reacteevCloudFrench = frenchExperiences.ReacteevDevOpsKubernetes as {
+    impacts: { metric: string; description: string }[];
+  };
+  expect(reacteevCloudFrench.impacts[2]).toEqual({
+    metric: '≈ 30',
+    description: 'Namespaces Kubernetes administrés chez Reacteev',
+  });
+
+  const reacteevIaAutomation = experiences.ReacteevIaAutomation as {
+    version: string;
+    summary: string;
+    duration: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(reacteevIaAutomation.version).toBe('V2');
+  expect(reacteevIaAutomation.duration).toBe('18 months');
+  expect(reacteevIaAutomation.summary).toContain('AI-powered automation');
+  expect(reacteevIaAutomation.achievements).toHaveLength(2);
+  expect(reacteevIaAutomation.achievements[0]!.details[0])
+    .toContain('AI analysis of PDF or Word CVs');
+  expect(reacteevIaAutomation.impacts).toEqual([
+    {
+      metric: '90%',
+      description: 'Time to produce an AI-generated skills dossier. From 2-3 hours down to 15 minutes.',
+    },
+  ]);
+  const frenchExperiencesForIaAutomation = new CurriculumVitae('fr').getExperiences();
+  const reacteevIaAutomationFrench = frenchExperiencesForIaAutomation.ReacteevIaAutomation as {
+    duration: string;
+    impacts: { metric: string; description: string }[];
+  };
+  expect(reacteevIaAutomationFrench.duration).toBe('18 mois');
+  expect(reacteevIaAutomationFrench.impacts[0]).toEqual({
+    metric: '90\u00A0%',
+    description: 'Temps de production d’un dossier de compétences grâce à l’IA. De 2-3 heures à 15 minutes.',
+  });
+
+  const reacteevBnppRiskIaDev = experiences.ReacteevBnppRiskIADev as {
+    version: string;
+    client: string;
+    achievements: { title: string; details: string[] }[];
+    impacts: { metric: string; description: string }[];
+  };
+  expect(reacteevBnppRiskIaDev.version).toBe('V2');
+  expect(reacteevBnppRiskIaDev.client).toBe('BNPP Risk');
+  expect(reacteevBnppRiskIaDev.achievements[0]!.details[0])
+    .toContain('Jython/Python 2 and Java to Python 3.11');
+  expect(reacteevBnppRiskIaDev.impacts).toEqual([
+    {
+      metric: '2.5M',
+      description: 'Lines of code involved in an AI migration project',
+    },
+  ]);
+  const frenchExperiencesForBnppRisk = new CurriculumVitae('fr').getExperiences();
+  const reacteevBnppRiskIaDevFrench = frenchExperiencesForBnppRisk.ReacteevBnppRiskIADev as {
+    impacts: { metric: string; description: string }[];
+  };
+  expect(reacteevBnppRiskIaDevFrench.impacts[0]).toEqual({
+    metric: '2,5 M',
+    description: 'Lignes de code concernées par un projet de migration IA',
+  });
 
   const bnppRisk = experiences.ReacteevBnppRiskCoach as {
     version: string;

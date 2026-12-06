@@ -87,7 +87,6 @@ it('omits empty optional V2 sections', () => {
     version: 'V2',
     client: 'BP2S',
     date: '2021 - 2023',
-    duration: '21 months',
     job: 'Agile Coach',
     summary: 'Supporting business and IT teams.',
     society: { name: 'Reacteev', address: 'Paris, France' },
@@ -100,6 +99,7 @@ it('omits empty optional V2 sections', () => {
   expect(component.find('section[aria-label="experiences.achievements"]').exists()).toBe(false);
   expect(component.find('section[aria-label="experiences.impacts"]').exists()).toBe(false);
   expect(component.find('.experience-details-toggle').exists()).toBe(false);
+  expect(component.find('.experience-intro header span.bg-gray-100').exists()).toBe(false);
 });
 
 it('includes testimonials in the details toggle', async () => {
