@@ -456,8 +456,8 @@
     },
     "ReacteevIfcamLcl": {
       "date": {
-        "fr": "Janvier 2024 - Septembre 2025",
-        "en": "January 2024 - September 2025"
+        "fr": "Janvier 2024 - Novembre 2026",
+        "en": "January 2024 - November 2026"
       },
       "job": {
         "fr": "Formateur Squad Leader",
@@ -469,10 +469,10 @@
       },
       "missions": {
         "fr": [
-          "Formation intensive de 2 jours destinée à 80 collaborateurs sur 10 sessions pour développer les compétences en leadership opérationnel agile, encourager l’autonomie des équipes et optimiser la performance collective."
+          "Formation intensive de 2 jours destinée à 100 collaborateurs sur 12 sessions pour développer les compétences en leadership opérationnel agile, encourager l’autonomie des équipes et optimiser la performance collective."
         ],
         "en": [
-          "Intensive 2-day training for 80 employees over 10 sessions to develop agile operational leadership skills, encourage team autonomy and optimise collective performance."
+          "Intensive 2-day training for 100 employees over 12 sessions to develop agile operational leadership skills, encourage team autonomy and optimise collective performance."
         ]
       }
     },
